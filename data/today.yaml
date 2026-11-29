@@ -1,71 +1,56 @@
-date: 2026-11-28
+date: 2026-11-29
 subject: Your Tech Digest
 intro: Curated news on AI, robotics, chips and engineering. Feel free to tweak
   this intro in data/today.yaml.
 articles:
-  - title: Swift Saw the Secrets of Space Before Falling to Earth
-    url: https://www.wired.com/story/swift-saw-the-secrets-of-space-before-falling-to-earth/
-    summary: Designed for a two-year mission, the Neil Gehrels Swift Observatory saw
-      thousands of gamma-ray bursts and stars being torn apart by black holes
-      over 22 years before burning up in Earth’s atmosphere.
-    imageUrl: https://media.wired.com/photos/6afdfad71581bbef3a3945cc/191:100/w_1280,c_limit/Swift_in_space_15_ac.jpg
-    categories:
-      - Science
-      - Science / Space
-    publishedAt: 2026-11-28T11:30:00.000Z
-    source: WIRED science
-  - title: The physics wall facing orbital AI data centers
-    url: https://techxplore.com/news/2026-11-physics-wall-orbital-ai-centers.html
-    summary: Basing entire business plans on back-of-the-envelope calculations might
-      not seem like the best idea. However, according to a new paper by Dr.
-      Slava Turyshev of NASA's Jet Propulsion Laboratory, available as a
-      preprint on arXiv, that is precisely what the companies touting orbital AI
-      data centers are doing.
-    imageUrl: https://scx2.b-cdn.net/gfx/news/2026/the-physics-wall-facin.jpg
-    categories:
-      - Computing & Networks
-    publishedAt: 2026-11-28T02:40:05.000Z
-    source: TechXplore — Computer Science
-  - title: Frozen language model helps predict materials properties with roughly 95%
-      less training time
-    url: https://techxplore.com/news/2026-11-frozen-language-materials-properties-roughly.html
-    summary: Discovering new materials often involves predicting their properties
-      before investing time and resources in making and testing them in the
-      laboratory. Machine-learning models are widely used to estimate important
-      properties, such as band gap and formation energy, helping researchers
-      narrow down candidate materials. More recently, large language models
-      (LLMs) have offered a flexible way to represent materials through text for
-      property prediction.
-    imageUrl: https://scx2.b-cdn.net/gfx/news/hires/2026/zebra-prop-a-lightweig.jpg
-    categories:
-      - Artificial Intelligence
-    publishedAt: 2026-11-27T18:40:02.000Z
-    source: TechXplore — AI & Machine Learning
-  - title: This ER Doctor Became a Hospital’s First Clinical AI Engineer
-    url: https://spectrum.ieee.org/clinical-ai-engineer-dinesh-rai
-    summary: When Boston Children’s Hospital posted a job listing for a prompt
-      engineer in 2023, Dinesh Rai decided to apply. He didn’t expect to get the
-      job.
-    imageUrl: https://spectrum.ieee.org/media-library/smiling-man-in-glasses-sits-at-a-desk-surrounded-by-computer-monitors-and-gadgets.png?id=68731256&width=1200&height=800&coordinates=0%2C0%2C0%2C0
-    categories:
-      - Typedepartments
-      - Prompt-engineering
-      - Medical-ai
-      - Hospitals
-      - Large-language-models
-    publishedAt: 2026-11-27T14:00:01.000Z
-    source: IEEE Spectrum — AI
-  - title: "From lab to blueberry field: Blueberry-picking robot uses soft silicone
-      bands to selectively harvest ripe fruit"
-    url: https://techxplore.com/news/2026-11-lab-blueberry-field-robot-soft.html
-    summary: Building a robot that can pick blueberries without damaging the fruit
-      is a technical challenge. Turning that robot into something growers can
-      afford and use in the field presents a different set of questions.
-    imageUrl: https://scx2.b-cdn.net/gfx/news/hires/2026/from-lab-to-blueberry.jpg
+  - title: AI helps a robot dog go on a solo hike in the Swiss Alps
+    url: https://techxplore.com/news/2026-11-ai-robot-dog-solo-hike.html
+    summary: A four-legged robot dog called ANYmal D has completed a 6.3-mile
+      (10.1-kilometer) hike through the Swiss Alps with minimal human
+      intervention. That it was able to make its own decisions about where to
+      walk and navigate different types of terrain was largely thanks to a new
+      AI navigation system developed by researchers at ETH Zurich and Apple.
+    imageUrl: https://scx2.b-cdn.net/gfx/news/2026/ai-helps-a-robot-dog-g.jpg
     categories:
       - Robotics
-    publishedAt: 2026-11-27T12:40:01.000Z
+    publishedAt: 2026-11-29T13:00:01.000Z
     source: TechXplore — Robotics
+  - title: Mathematicians Spent Decades Making a Sandwich—Well Sort Of
+    url: https://www.wired.com/story/mathematicians-spent-decades-making-a-sandwich-well-sort-of/
+    summary: Solving the graph sandwich conjecture provides a way to map out complex
+      networks that would otherwise be nearly impossible to analyze together.
+    imageUrl: https://media.wired.com/photos/6b054c867982c4967c2f533c/191:100/w_1280,c_limit/GraphSandwiches-crKristinaArmitage-Lede.jpg
+    categories:
+      - Science
+      - Science / Physics and Math
+    publishedAt: 2026-11-29T11:30:00.000Z
+    source: WIRED science
+  - title: "Poetry for Engineers: Prompt Engineering for Odysseus"
+    url: https://spectrum.ieee.org/poetry-for-engineers-odysseus
+    summary: Odysseus asks the oracle:Shortest route to Ithaca?Avoid Cyclops.Avoid
+      Sirens.Prefer ferries with Wi-Fi.The oracle thinks for three
+      seconds:Recalculating...Thinking...Would you like a more scenic route?
+    imageUrl: https://spectrum.ieee.org/media-library/an-ancient-greek-vase-featuring-an-oracle-and-a-robed-man-the-man-s-face-is-covered-by-a-speech-bubble-from-the-oracle-that-is.png?id=68731315&width=1245&height=700&coordinates=0%2C87%2C0%2C87
+    categories:
+      - Artificial-intelligence
+      - Poetry
+      - Verse-becomes-electric
+      - Typedepartments
+      - Prompt-engineering
+    publishedAt: 2026-11-28T14:00:01.000Z
+    source: IEEE Spectrum — AI
+  - title: Scientists create stunning, non-fading paint without a single pigment
+    url: https://www.sciencedaily.com/releases/2026/11/261127203630.htm
+    summary: Researchers have developed a pigment-free coating that delivers the
+      rich, glossy appearance of automotive paint without the problem of fading.
+      Inspired by nature, the technology uses microscopic silicon spheres to
+      produce durable colors that remain consistent from different viewing
+      angles. The coating is so lightweight that the color layer for an entire
+      passenger airliner could theoretically weigh less than a carton of milk.
+    imageUrl: https://www.sciencedaily.com/images/1920/glossy-cars.webp
+    categories: []
+    publishedAt: 2026-11-28T13:34:17.000Z
+    source: ScienceDaily — Engineering
   - title: A New Breed of Chip Runs AI Models Using Waves of Light
     url: https://www.wired.com/story/a-new-breed-of-chip-runs-ai-models-using-waves-of-light/
     summary: German company Q.ANT is trying to cut the amount of energy required to
@@ -86,7 +71,7 @@ articles:
     imageUrl: https://www.sciencedaily.com/images/1920/sidewall-poled-lithium-niobate-device.webp
     categories: []
     publishedAt: 2026-11-27T03:22:20.000Z
-    source: ScienceDaily — Engineering
+    source: ScienceDaily — Computer Science
   - title: How DARPA Challenged Teams to Bring Robots Into Disaster Triage
     url: https://spectrum.ieee.org/darpa-triage-challenge-final-robots
     summary: On 5 November, 10 teams descended upon a 52-acre mock town in College
