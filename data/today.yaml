@@ -1,20 +1,69 @@
-date: 2026-11-29
+date: 2026-11-30
 subject: Your Tech Digest
 intro: Curated news on AI, robotics, chips and engineering. Feel free to tweak
   this intro in data/today.yaml.
 articles:
-  - title: AI helps a robot dog go on a solo hike in the Swiss Alps
-    url: https://techxplore.com/news/2026-11-ai-robot-dog-solo-hike.html
-    summary: A four-legged robot dog called ANYmal D has completed a 6.3-mile
-      (10.1-kilometer) hike through the Swiss Alps with minimal human
-      intervention. That it was able to make its own decisions about where to
-      walk and navigate different types of terrain was largely thanks to a new
-      AI navigation system developed by researchers at ETH Zurich and Apple.
-    imageUrl: https://scx2.b-cdn.net/gfx/news/2026/ai-helps-a-robot-dog-g.jpg
+  - title: Would you trust an AI-powered robot to be your coworker?
+    url: https://techxplore.com/news/2026-11-ai-powered-robot-coworker.html
+    summary: Artificial intelligence might be fueling fears that machines could
+      eventually take people's jobs. But robotics and AI researcher Dr. Yuqian
+      Lu believes the future of work could be a much more harmonious
+      collaboration between humans and AI, with people firmly in control.
+    imageUrl: https://scx2.b-cdn.net/gfx/news/2026/would-you-trust-an-ai.jpg
     categories:
       - Robotics
-    publishedAt: 2026-11-29T13:00:01.000Z
+    publishedAt: 2026-11-30T14:00:04.000Z
     source: TechXplore — Robotics
+  - title: This bullet-stopping metal foam could make cars dramatically safer
+    url: https://www.sciencedaily.com/releases/2026/11/261130004225.htm
+    summary: A lightweight metal foam could revolutionize automotive safety, with
+      simulations showing reductions in crash severity of up to 94% compared
+      with conventional designs. The material absorbs impact energy more
+      effectively without adding weight and could also help protect electric
+      vehicle batteries from damage and fire.
+    imageUrl: https://www.sciencedaily.com/images/1920/composite-metal-foam-car-collision.webp
+    categories: []
+    publishedAt: 2026-11-30T12:45:40.000Z
+    source: ScienceDaily — Engineering
+  - title: An Actual End-to-End Encrypted AI Chatbot Has Arrived—Sort Of
+    url: https://www.wired.com/story/bel-zero-end-to-end-encrypted-llm-research-preview/
+    summary: Bel-0, the first large language model to offer so-called fully
+      homomorphic encryption, is comically slow and has limited capabilities. It
+      also may represent a new way forward for fully private AI tools.
+    imageUrl: https://media.wired.com/photos/6b05f7925ff01881436fe211/191:100/w_1280,c_limit/Security_The%20First%20End-to-End%20Encrypted%20AI%20Chatbot%20Has%20Arrived_v1.jpg
+    categories:
+      - Security
+      - Security / Privacy
+    publishedAt: 2026-11-30T08:00:00.000Z
+    source: WIRED (AI)
+  - title: A new model helps AI and humans team up effectively
+    url: https://news.mit.edu/2026/new-model-helps-ai-and-humans-team-up-effectively-1130
+    summary: Even the most capable AI assistant won’t improve the accuracy of a
+      human decision-maker if the human doesn’t realize the AI is telling them
+      something they already know. In fact, this misunderstanding can hurt the
+      team’s performance.
+    imageUrl: https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202611/MIT-CorrelationNeglect-01-press.jpg?itok=7qjtzhRm
+    categories: []
+    publishedAt: 2026-11-30T05:00:00.000Z
+    source: MIT Artificial Intelligence
+  - title: Our 10 Favorite DIY Hands On Projects, 2026 Edition
+    url: https://spectrum.ieee.org/hands-on-diy-2678501503
+    summary: "It’s time to give you all another peek behind the curtain here at IEEE
+      Spectrum. Back in 2022, I published a roundup of the most popular Hands On
+      projects from the previous five years. This was pretty easy to do: I
+      reached into the bowels of our web analytics software and pulled out the
+      top 25 percent of our most-read articles. The big winners were radio,
+      retrocomputing, and hi-fi audio projects. We had a nice chart and
+      everything. But I can’t do that anymore. Now I need your help."
+    imageUrl: https://spectrum.ieee.org/media-library/diagram-of-numbered-gadgets-including-satellite-consoles-sensors-an-accordion-keyboard.png?id=68750921&width=980
+    categories:
+      - Roundup
+      - Best-of
+      - Citizen-science
+      - Retrocomputing
+      - Typedepartments
+    publishedAt: 2026-11-29T14:00:01.000Z
+    source: IEEE Spectrum — DIY
   - title: Mathematicians Spent Decades Making a Sandwich—Well Sort Of
     url: https://www.wired.com/story/mathematicians-spent-decades-making-a-sandwich-well-sort-of/
     summary: Solving the graph sandwich conjecture provides a way to map out complex
@@ -30,7 +79,7 @@ articles:
     summary: Odysseus asks the oracle:Shortest route to Ithaca?Avoid Cyclops.Avoid
       Sirens.Prefer ferries with Wi-Fi.The oracle thinks for three
       seconds:Recalculating...Thinking...Would you like a more scenic route?
-    imageUrl: https://spectrum.ieee.org/media-library/an-ancient-greek-vase-featuring-an-oracle-and-a-robed-man-the-man-s-face-is-covered-by-a-speech-bubble-from-the-oracle-that-is.png?id=68731315&width=1245&height=700&coordinates=0%2C87%2C0%2C87
+    imageUrl: https://spectrum.ieee.org/media-library/an-ancient-greek-vase-featuring-an-oracle-and-a-robed-man-the-man-s-face-is-covered-by-a-speech-bubble-from-the-oracle-that-is.png?id=68731315&width=1200&height=800&coordinates=0%2C39%2C0%2C39
     categories:
       - Artificial-intelligence
       - Poetry
@@ -39,28 +88,6 @@ articles:
       - Prompt-engineering
     publishedAt: 2026-11-28T14:00:01.000Z
     source: IEEE Spectrum — AI
-  - title: Scientists create stunning, non-fading paint without a single pigment
-    url: https://www.sciencedaily.com/releases/2026/11/261127203630.htm
-    summary: Researchers have developed a pigment-free coating that delivers the
-      rich, glossy appearance of automotive paint without the problem of fading.
-      Inspired by nature, the technology uses microscopic silicon spheres to
-      produce durable colors that remain consistent from different viewing
-      angles. The coating is so lightweight that the color layer for an entire
-      passenger airliner could theoretically weigh less than a carton of milk.
-    imageUrl: https://www.sciencedaily.com/images/1920/glossy-cars.webp
-    categories: []
-    publishedAt: 2026-11-28T13:34:17.000Z
-    source: ScienceDaily — Engineering
-  - title: A New Breed of Chip Runs AI Models Using Waves of Light
-    url: https://www.wired.com/story/a-new-breed-of-chip-runs-ai-models-using-waves-of-light/
-    summary: German company Q.ANT is trying to cut the amount of energy required to
-      run AI models by using light to perform the toughest calculations.
-    imageUrl: https://media.wired.com/photos/6b073e1d34813a006d725bef/191:100/w_1280,c_limit/QANT-CEO-QandA-Business.jpg
-    categories:
-      - Business
-      - Business / Artificial Intelligence
-    publishedAt: 2026-11-27T07:00:00.000Z
-    source: WIRED (AI)
   - title: Harvard’s tiny UV light chip could help shrink quantum computers
     url: https://www.sciencedaily.com/releases/2026/11/261126063333.htm
     summary: Harvard-led researchers have developed a microscopic device that
@@ -101,16 +128,6 @@ articles:
     categories: []
     publishedAt: 2026-11-25T09:30:54.000Z
     source: ScienceDaily — Robotics
-  - title: Agentic system personalizes physical controls to help users “DJ their art”
-    url: https://news.mit.edu/2026/tangimap-agentic-system-personalizes-physical-controls-help-users-dj-their-art-1124
-    summary: In 2017, Apple removed the home button from its iPhones. Users lost a
-      convenient, tangible control — part of a larger shift to digital buttons,
-      knobs, and sliders we also see in cars (like with radio presets and air
-      conditioning) and kitchens (see smart fridges).
-    imageUrl: https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202611/MIT-csail-TangiMap.jpg?itok=eoPhYjUD
-    categories: []
-    publishedAt: 2026-11-24T19:30:00.000Z
-    source: MIT Artificial Intelligence
   - title: New approach enables physically consistent AI models of chaotic systems
     url: https://news.mit.edu/new-approach-enables-physically-consistent-ai-models-chaotic-systems-1120
     summary: Modeling of complex, chaotic processes such as weather and climate
@@ -150,22 +167,3 @@ articles:
     categories: []
     publishedAt: 2026-11-18T19:00:00.000Z
     source: MIT Robotics
-  - title: Build a Hidden Lock With a Magnetic Imager
-    url: https://spectrum.ieee.org/magnetic
-    summary: Like many a nerd, I have a certain fascination with locks. This
-      originates in reading the memoir Surely You’re Joking, Mr. Feynman as a
-      teenager, in which Richard Feynman recounts picking locks and cracking
-      combinations while at his day job working on the Manhattan Project at Los
-      Alamos. I currently have a couple of locksport pick sets and training
-      locks that I purchased at hacker conferences over the years (although I’m
-      still terrible at it), and I delight in the YouTube exploits of folks like
-      the LockPickingLawyer.
-    imageUrl: https://spectrum.ieee.org/media-library/a-medium-sized-box-with-an-open-lid-inside-is-a-lock-mechanism-a-battery-pack-and-some-circuit-boards.png?id=68493268&width=1245&height=700&coordinates=0%2C385%2C0%2C386
-    categories:
-      - Physical-security
-      - Typedepartments
-      - Lock
-      - Magnetic-imaging
-      - Teensy
-    publishedAt: 2026-10-26T13:00:02.000Z
-    source: IEEE Spectrum — DIY
