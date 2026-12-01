@@ -1,19 +1,130 @@
-date: 2026-11-30
+date: 2026-12-01
 subject: Your Tech Digest
 intro: Curated news on AI, robotics, chips and engineering. Feel free to tweak
   this intro in data/today.yaml.
 articles:
-  - title: Would you trust an AI-powered robot to be your coworker?
-    url: https://techxplore.com/news/2026-11-ai-powered-robot-coworker.html
-    summary: Artificial intelligence might be fueling fears that machines could
-      eventually take people's jobs. But robotics and AI researcher Dr. Yuqian
-      Lu believes the future of work could be a much more harmonious
-      collaboration between humans and AI, with people firmly in control.
-    imageUrl: https://scx2.b-cdn.net/gfx/news/2026/would-you-trust-an-ai.jpg
+  - title: Children, AI, and chatbots
+    url: https://news.mit.edu/2026/children-ai-and-chatbots-1201
+    summary: The recent Arthur Miller Lecture on Science and Ethics focused on
+      advances in children's toys with artificial intelligence capabilities and
+      the implications for childhood and society.
+    imageUrl: https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202611/mit-shass-ArthurMillerPanel.jpg?itok=qW94DEjJ
+    categories: []
+    publishedAt: 2026-12-01T22:00:00.000Z
+    source: MIT Artificial Intelligence
+  - title: A new form of memory helps robots learn complex skills
+    url: https://news.mit.edu/2026/new-form-memory-helps-robots-learn-complex-skills-1201
+    summary: If “to err is human,” you could say robots are superhuman. They’re more
+      error-prone than we are, even when tasked with things like home and
+      factory chores that we might consider easy.
+    imageUrl: https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202611/mit-csail-vlm-learning.jpg?itok=5w6sPdDl
+    categories: []
+    publishedAt: 2026-12-01T21:35:00.000Z
+    source: MIT Robotics
+  - title: Everything to Know About the Earthquakes That Shook California, Alaska,
+      and Mexico
+    url: https://www.wired.com/story/everything-to-know-earthquakes-california-alaska-and-mexico/
+    summary: While it might seem too weird for the recent run of tremors to be a
+      coincidence, the faults that shifted are too far apart to be related.
+    imageUrl: https://media.wired.com/photos/6b0dcdc3af8baa2bb35af394/191:100/w_1280,c_limit/Everything-to-Know-About-Earthquakes-That-Shook-California-Alaska-Mexico-2307096930.jpg
+    categories:
+      - Science
+      - Science / Environment
+    publishedAt: 2026-12-01T21:05:19.000Z
+    source: WIRED science
+  - title: Elon Musk’s Neuralink Widens Its Lead in the Brain Implant Race
+    url: https://www.wired.com/story/elon-musk-neuralink-widens-lead-in-brain-implant-race/
+    summary: The company has received FDA approval to launch the first pivotal trial
+      for an implantable brain-computer interface in the US, a key step toward
+      commercialization.
+    imageUrl: https://media.wired.com/photos/6b0db87536ddeb589ef175ca/191:100/w_1280,c_limit/Science_Elonneuralink_v3.jpg
+    categories:
+      - Science
+      - Science / Biotech
+    publishedAt: 2026-12-01T20:42:45.000Z
+    source: WIRED (AI)
+  - title: Audio world model anchors sound sources in 3D scenes
+    url: https://techxplore.com/news/2026-12-audio-world-anchors-sources-3d.html
+    summary: When it comes to realistic immersive technology, what someone hears is
+      as important as what they see. That's why researchers from Georgia Tech
+      and Dolby Laboratories are introducing new audio world models—world models
+      that include immersive, spatially consistent audio within their 3D
+      environments.
+    imageUrl: https://scx2.b-cdn.net/gfx/news/2026/researchers-work-with-1.jpg
+    categories:
+      - Artificial Intelligence
+    publishedAt: 2026-12-01T20:00:05.000Z
+    source: TechXplore — AI & Machine Learning
+  - title: Programmable optical network switches could make it easier to adopt new
+      multicore fiber technologies
+    url: https://techxplore.com/news/2026-12-programmable-optical-network-easier-multicore.html
+    summary: Multicore fibers (MCFs) can increase the capacity of optical fiber
+      networks by carrying multiple data streams simultaneously through their
+      light-guiding cores. However, connecting MCFs with different core
+      arrangements often requires specialized hardware. In a recent study,
+      researchers from Japan developed a flexible optical switch using a
+      programmable liquid-crystal-on-silicon spatial light modulator that can
+      dynamically connect different MCF designs. This approach could simplify
+      future optical fiber network upgrades.
+    imageUrl: https://scx2.b-cdn.net/gfx/news/2026/optical-patch-fiber-co.jpg
+    categories:
+      - Electronics
+    publishedAt: 2026-12-01T18:00:04.000Z
+    source: TechXplore — Computer Science
+  - title: AWS Bets Formal Logic Can Keep AI Agents in Line
+    url: https://spectrum.ieee.org/aws-greenlight-formal-logic-agents
+    summary: Companies are racing to deploy AI agents in everything from customer
+      service to software engineering, but there’s no reliable way to stop them
+      misbehaving. Amazon Web Services (AWS) is now unveiling a tool that turns
+      developers’ plain-English rules into mathematically verifiable policies
+      that agents can’t break.
+    imageUrl: https://spectrum.ieee.org/media-library/abstract-flowchart-with-pixelated-neon-shapes.jpg?id=68805846&width=1200&height=800&coordinates=156%2C0%2C156%2C0
+    categories:
+      - Aws
+      - Ai-agents
+      - Ai-safety
+      - Mathematical-model
+    publishedAt: 2026-12-01T16:30:02.000Z
+    source: IEEE Spectrum — AI
+  - title: Exoskeletons lighten the load on muscles during standing and sitting,
+      review finds
+    url: https://techxplore.com/news/2026-12-exoskeletons-muscles.html
+    summary: Wearable exoskeletons are helping older people and people with physical
+      challenges stand and sit with less muscular effort, but there is room for
+      improvement, according to a systematic review published in the Journal of
+      Bionic Engineering. Dr. Rong Situ, senior lecturer in mechanical
+      engineering at James Cook University, and Ph.D. student Mimi Li
+      co-authored the paper in collaboration with Dr. Shou-Han Zhou at Cardiff
+      University and professor Xupeng Wang at Xi'an University of Technology in
+      China.
+    imageUrl: https://scx2.b-cdn.net/gfx/news/hires/2026/exoskeletons-make-a-st.jpg
     categories:
       - Robotics
-    publishedAt: 2026-11-30T14:00:04.000Z
+    publishedAt: 2026-12-01T15:40:01.000Z
     source: TechXplore — Robotics
+  - title: A tiny electronic device that learns like the brain could transform AI
+    url: https://www.sciencedaily.com/releases/2026/11/261129014725.htm
+    summary: Researchers have developed brain-inspired electronic components that
+      can process information, store memories, and adapt based on previous
+      activity. The technology uses special oxide materials to mimic fundamental
+      behaviors of neurons and synapses. A single nanoscale component can even
+      perform three different electronic functions.
+    imageUrl: https://www.sciencedaily.com/images/1920/brain-inspired-electronics-components.webp
+    categories: []
+    publishedAt: 2026-12-01T12:25:47.000Z
+    source: ScienceDaily — Robotics
+  - title: At MIT, Darío Gil SM ’00, PhD ’03 says, “we are in the middle of a
+      computing revolution”
+    url: https://news.mit.edu/2026/mit-dario-gil-says-we-are-middle-computing-revolution-1130
+    summary: “We are in the middle of a computing revolution that is going to
+      transform the practice of science and engineering in the United States and
+      the world,” said Darío Gil SM ’00, PhD ’03, U.S. Under Secretary for
+      Science at the U.S. Department of Energy, during the 2026 Nano Summit,
+      hosted by MIT.nano.
+    imageUrl: https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202611/mit-nanosummit-Anantha-%26-Dario.jpg?itok=395O37PH
+    categories: []
+    publishedAt: 2026-11-30T21:00:00.000Z
+    source: MIT Engineering
   - title: This bullet-stopping metal foam could make cars dramatically safer
     url: https://www.sciencedaily.com/releases/2026/11/261130004225.htm
     summary: A lightweight metal foam could revolutionize automotive safety, with
@@ -25,27 +136,6 @@ articles:
     categories: []
     publishedAt: 2026-11-30T12:45:40.000Z
     source: ScienceDaily — Engineering
-  - title: An Actual End-to-End Encrypted AI Chatbot Has Arrived—Sort Of
-    url: https://www.wired.com/story/bel-zero-end-to-end-encrypted-llm-research-preview/
-    summary: Bel-0, the first large language model to offer so-called fully
-      homomorphic encryption, is comically slow and has limited capabilities. It
-      also may represent a new way forward for fully private AI tools.
-    imageUrl: https://media.wired.com/photos/6b05f7925ff01881436fe211/191:100/w_1280,c_limit/Security_The%20First%20End-to-End%20Encrypted%20AI%20Chatbot%20Has%20Arrived_v1.jpg
-    categories:
-      - Security
-      - Security / Privacy
-    publishedAt: 2026-11-30T08:00:00.000Z
-    source: WIRED (AI)
-  - title: A new model helps AI and humans team up effectively
-    url: https://news.mit.edu/2026/new-model-helps-ai-and-humans-team-up-effectively-1130
-    summary: Even the most capable AI assistant won’t improve the accuracy of a
-      human decision-maker if the human doesn’t realize the AI is telling them
-      something they already know. In fact, this misunderstanding can hurt the
-      team’s performance.
-    imageUrl: https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202611/MIT-CorrelationNeglect-01-press.jpg?itok=7qjtzhRm
-    categories: []
-    publishedAt: 2026-11-30T05:00:00.000Z
-    source: MIT Artificial Intelligence
   - title: Our 10 Favorite DIY Hands On Projects, 2026 Edition
     url: https://spectrum.ieee.org/hands-on-diy-2678501503
     summary: "It’s time to give you all another peek behind the curtain here at IEEE
@@ -64,48 +154,14 @@ articles:
       - Typedepartments
     publishedAt: 2026-11-29T14:00:01.000Z
     source: IEEE Spectrum — DIY
-  - title: Mathematicians Spent Decades Making a Sandwich—Well Sort Of
-    url: https://www.wired.com/story/mathematicians-spent-decades-making-a-sandwich-well-sort-of/
-    summary: Solving the graph sandwich conjecture provides a way to map out complex
-      networks that would otherwise be nearly impossible to analyze together.
-    imageUrl: https://media.wired.com/photos/6b054c867982c4967c2f533c/191:100/w_1280,c_limit/GraphSandwiches-crKristinaArmitage-Lede.jpg
-    categories:
-      - Science
-      - Science / Physics and Math
-    publishedAt: 2026-11-29T11:30:00.000Z
-    source: WIRED science
-  - title: "Poetry for Engineers: Prompt Engineering for Odysseus"
-    url: https://spectrum.ieee.org/poetry-for-engineers-odysseus
-    summary: Odysseus asks the oracle:Shortest route to Ithaca?Avoid Cyclops.Avoid
-      Sirens.Prefer ferries with Wi-Fi.The oracle thinks for three
-      seconds:Recalculating...Thinking...Would you like a more scenic route?
-    imageUrl: https://spectrum.ieee.org/media-library/an-ancient-greek-vase-featuring-an-oracle-and-a-robed-man-the-man-s-face-is-covered-by-a-speech-bubble-from-the-oracle-that-is.png?id=68731315&width=1200&height=800&coordinates=0%2C39%2C0%2C39
-    categories:
-      - Artificial-intelligence
-      - Poetry
-      - Verse-becomes-electric
-      - Typedepartments
-      - Prompt-engineering
-    publishedAt: 2026-11-28T14:00:01.000Z
-    source: IEEE Spectrum — AI
-  - title: Harvard’s tiny UV light chip could help shrink quantum computers
-    url: https://www.sciencedaily.com/releases/2026/11/261126063333.htm
-    summary: Harvard-led researchers have developed a microscopic device that
-      generates 120 times more ultraviolet light than previous comparable
-      approaches by efficiently converting red light into UV. The breakthrough
-      could unlock smaller quantum computers, ultra-precise atomic clocks, and
-      compact environmental sensors.
-    imageUrl: https://www.sciencedaily.com/images/1920/sidewall-poled-lithium-niobate-device.webp
-    categories: []
-    publishedAt: 2026-11-27T03:22:20.000Z
-    source: ScienceDaily — Computer Science
   - title: How DARPA Challenged Teams to Bring Robots Into Disaster Triage
     url: https://spectrum.ieee.org/darpa-triage-challenge-final-robots
-    summary: On 5 November, 10 teams descended upon a 52-acre mock town in College
-      Station, Texas called Disaster City. They were there for a nine-day
-      competition to see how well teams of robots and humans could navigate
-      simulated catastrophes, like a market ravaged by a tornado and a nighttime
-      strike on a military base. At stake? US $2.5 million in prize money.
+    summary: On 5 November, 10 teams descended upon a 21-hectare mock town in
+      College Station, Texas, called Disaster City. They were there for a
+      nine-day competition to see how well teams of robots and humans could
+      navigate simulated catastrophes, like a market ravaged by a tornado or a
+      nighttime strike on a military base. At stake? US $2.5 million in prize
+      money.
     imageUrl: https://spectrum.ieee.org/media-library/a-helmeted-woman-calling-out-to-a-quadruped-robot-during-a-simulated-field-disaster.jpg?id=68752154&width=1245&height=700&coordinates=0%2C120%2C0%2C120
     categories:
       - Darpa
@@ -115,55 +171,3 @@ articles:
       - Search-and-rescue
     publishedAt: 2026-11-25T15:00:03.000Z
     source: IEEE Spectrum — Robotics
-  - title: What is a thought made of? Why human consciousness may be beyond AI’s reach
-    url: https://www.sciencedaily.com/releases/2026/11/261124055712.htm
-    summary: A new theory suggests that the brain may chemically encode and retrieve
-      memories rather than relying solely on electrical signals. Researchers
-      propose that interactions between brain cells and their molecular
-      surroundings could help explain the intimate connection between memory,
-      emotion, and thought. Their findings challenge the assumption that
-      increasingly powerful computers could eventually develop human-like
-      consciousness.
-    imageUrl: https://www.sciencedaily.com/images/1920/human-vs-ai-brain-thought-consciousness.webp
-    categories: []
-    publishedAt: 2026-11-25T09:30:54.000Z
-    source: ScienceDaily — Robotics
-  - title: New approach enables physically consistent AI models of chaotic systems
-    url: https://news.mit.edu/new-approach-enables-physically-consistent-ai-models-chaotic-systems-1120
-    summary: Modeling of complex, chaotic processes such as weather and climate
-      patterns and turbulent flows in aviation or in ocean currents has advanced
-      enormously in recent years. However, such models are still prone to drift
-      into physically impossible predictions over time.
-    imageUrl: https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202611/mit-lids-stable_chaos.jpg?itok=yDuaaSB5
-    categories: []
-    publishedAt: 2026-11-20T20:00:00.000Z
-    source: MIT Engineering
-  - title: I Don’t Trust Visual Recordings Anymore. But One Day I Will Again
-    url: https://spectrum.ieee.org/fighting-back-against-deep-fakes
-    summary: In March of this year, a flurry of emails and text messages from a half
-      dozen reporters around the world disrupted my quiet Saturday morning. An
-      Iranian news agency had aired a week-old video of what appeared to be a
-      U.S.-made Tomahawk missile hitting a school. News reports claimed that the
-      strike killed more than 175 people, most of them children. The U.S.
-      president and military denied responsibility. In the age of generative AI
-      and all things deepfake, everyone—including me—was skeptical of the
-      video’s authenticity.
-    imageUrl: https://spectrum.ieee.org/media-library/photo-collage-of-a-mans-face-featuring-glitched-distortions-and-abstract-shapes.jpg?id=68721975&width=1245&height=700&coordinates=0%2C469%2C0%2C470
-    categories:
-      - Deepfakes
-      - Generative-ai
-      - Digital-forensics
-      - Content-credentials
-    publishedAt: 2026-11-20T14:00:03.000Z
-    source: IEEE Spectrum — Computing & Chips
-  - title: "This featherweight, flying robot carries its own sensors and computers "
-    url: https://news.mit.edu/2026/featherweight-flying-robot-carries-its-own-sensors-and-computers-1118
-    summary: Over the past decade, MIT researchers have developed aerial microrobots
-      with bumblebee-like speed, agility, and durability, for tasks like
-      precision agriculture or search-and-rescue. But these featherweight
-      microrobots couldn’t carry the electronics needed for navigation, forcing
-      them to remain connected to a motion-capture system in the lab.
-    imageUrl: https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202611/MIT-Onboard-Microbot-A1-press.jpg?itok=-TluzTJd
-    categories: []
-    publishedAt: 2026-11-18T19:00:00.000Z
-    source: MIT Robotics
