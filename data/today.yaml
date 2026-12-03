@@ -1,8 +1,62 @@
-date: 2026-12-01
+date: 2026-12-03
 subject: Your Tech Digest
 intro: Curated news on AI, robotics, chips and engineering. Feel free to tweak
   this intro in data/today.yaml.
 articles:
+  - title: New Human Rights Complaint Targets OpenAI’s Emissions
+    url: https://www.wired.com/story/new-human-rights-complaint-targets-openais-emissions/
+    summary: A complaint filed to the United Nations includes an estimate that
+      OpenAI could be responsible for a medium-size country’s level of emissions
+      by 2030.
+    imageUrl: https://media.wired.com/photos/6b10607c8eb2493e59e273b7/191:100/w_1280,c_limit/OpenAI-Faces-Major-Complaint-UN-Business-2305723022.jpg
+    categories:
+      - Science
+      - Science / Environment
+    publishedAt: 2026-12-03T00:00:00.000Z
+    source: WIRED (AI)
+  - title: Film editing tool flags split-second changes so editors can test more cuts
+    url: https://techxplore.com/news/2026-12-tool-flags-editors.html
+    summary: In making a film—whether it be a feature, a short documentary or even a
+      TikTok—a filmmaker must make hundreds, even thousands, of decisions
+      involving flow and storytelling. Macro-level decisions involving clip
+      selection and story arc shape the narrative, but there are myriad granular
+      choices to be made, such as when to cut from the speaker to the listener
+      or how long to hold a pause between lines. Holding a pause a beat longer
+      or cutting right before someone reacts can completely change how a moment
+      feels.
+    imageUrl: https://scx2.b-cdn.net/gfx/news/hires/2026/computational-tool-can.jpg
+    categories:
+      - Computing & Networks
+    publishedAt: 2026-12-02T20:40:11.000Z
+    source: TechXplore — Computer Science
+  - title: Protective casing for microbes may enable therapies for bacterial
+      vaginosis, improving women’s health globally
+    url: https://news.mit.edu/2026/protective-casing-microbes-may-enable-bacterial-vaginosis-therapies-1202
+    summary: Beneficial bacteria offer a promising way to treat many diseases caused
+      by disruptions to the body’s microbiome. However, keeping these bacteria
+      stable throughout the manufacturing process and during transport has
+      proven a difficult challenge.
+    imageUrl: https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202612/MIT-Stabilized%20Lactobacillus-01-press.jpg?itok=swk2D4GS
+    categories: []
+    publishedAt: 2026-12-02T19:00:00.000Z
+    source: MIT Engineering
+  - title: The Proof That Shook Mathematics
+    url: https://spectrum.ieee.org/riemann-ai-proof
+    summary: "On 20 November, Anthropic mathematician Levent Alpöge announced that
+      he and Anthropic AI Claude had proven the Riemann hypothesis: one of the
+      most important open problems in mathematics. What followed was a mad rush
+      to post a competing entirely human-written proof, and a coffee- and
+      compute-fueled effort from the community to verify or not the mathematics
+      of both. Those 48 hours will go down as “one of the most dramatic events
+      in the history of mathematics,” says Carnegie Mellon University’s Jeremy
+      Avigad."
+    imageUrl: https://spectrum.ieee.org/media-library/crystallized-abstract-spirals-depicting-the-polar-graph-of-the-riemann-zeta-function.jpg?id=68753538&width=1245&height=700&coordinates=0%2C328%2C0%2C329
+    categories:
+      - Mathematics
+      - Ai
+      - Anthropic
+    publishedAt: 2026-12-02T16:00:01.000Z
+    source: IEEE Spectrum — AI
   - title: Children, AI, and chatbots
     url: https://news.mit.edu/2026/children-ai-and-chatbots-1201
     summary: The recent Arthur Miller Lecture on Science and Ethics focused on
@@ -21,87 +75,21 @@ articles:
     categories: []
     publishedAt: 2026-12-01T21:35:00.000Z
     source: MIT Robotics
-  - title: Everything to Know About the Earthquakes That Shook California, Alaska,
-      and Mexico
-    url: https://www.wired.com/story/everything-to-know-earthquakes-california-alaska-and-mexico/
-    summary: While it might seem too weird for the recent run of tremors to be a
-      coincidence, the faults that shifted are too far apart to be related.
-    imageUrl: https://media.wired.com/photos/6b0dcdc3af8baa2bb35af394/191:100/w_1280,c_limit/Everything-to-Know-About-Earthquakes-That-Shook-California-Alaska-Mexico-2307096930.jpg
-    categories:
-      - Science
-      - Science / Environment
-    publishedAt: 2026-12-01T21:05:19.000Z
-    source: WIRED science
-  - title: Elon Musk’s Neuralink Widens Its Lead in the Brain Implant Race
-    url: https://www.wired.com/story/elon-musk-neuralink-widens-lead-in-brain-implant-race/
-    summary: The company has received FDA approval to launch the first pivotal trial
-      for an implantable brain-computer interface in the US, a key step toward
-      commercialization.
-    imageUrl: https://media.wired.com/photos/6b0db87536ddeb589ef175ca/191:100/w_1280,c_limit/Science_Elonneuralink_v3.jpg
-    categories:
-      - Science
-      - Science / Biotech
-    publishedAt: 2026-12-01T20:42:45.000Z
-    source: WIRED (AI)
-  - title: Audio world model anchors sound sources in 3D scenes
-    url: https://techxplore.com/news/2026-12-audio-world-anchors-sources-3d.html
-    summary: When it comes to realistic immersive technology, what someone hears is
-      as important as what they see. That's why researchers from Georgia Tech
-      and Dolby Laboratories are introducing new audio world models—world models
-      that include immersive, spatially consistent audio within their 3D
-      environments.
-    imageUrl: https://scx2.b-cdn.net/gfx/news/2026/researchers-work-with-1.jpg
-    categories:
-      - Artificial Intelligence
-    publishedAt: 2026-12-01T20:00:05.000Z
-    source: TechXplore — AI & Machine Learning
-  - title: Programmable optical network switches could make it easier to adopt new
-      multicore fiber technologies
-    url: https://techxplore.com/news/2026-12-programmable-optical-network-easier-multicore.html
-    summary: Multicore fibers (MCFs) can increase the capacity of optical fiber
-      networks by carrying multiple data streams simultaneously through their
-      light-guiding cores. However, connecting MCFs with different core
-      arrangements often requires specialized hardware. In a recent study,
-      researchers from Japan developed a flexible optical switch using a
-      programmable liquid-crystal-on-silicon spatial light modulator that can
-      dynamically connect different MCF designs. This approach could simplify
-      future optical fiber network upgrades.
-    imageUrl: https://scx2.b-cdn.net/gfx/news/2026/optical-patch-fiber-co.jpg
-    categories:
-      - Electronics
-    publishedAt: 2026-12-01T18:00:04.000Z
-    source: TechXplore — Computer Science
   - title: AWS Bets Formal Logic Can Keep AI Agents in Line
     url: https://spectrum.ieee.org/aws-greenlight-formal-logic-agents
     summary: Companies are racing to deploy AI agents in everything from customer
       service to software engineering, but there’s no reliable way to stop them
-      misbehaving. Amazon Web Services (AWS) is now unveiling a tool that turns
-      developers’ plain-English rules into mathematically verifiable policies
-      that agents can’t break.
-    imageUrl: https://spectrum.ieee.org/media-library/abstract-flowchart-with-pixelated-neon-shapes.jpg?id=68805846&width=1200&height=800&coordinates=156%2C0%2C156%2C0
+      from misbehaving. Amazon Web Services (AWS) is now unveiling a tool that
+      turns developers’ plain-English rules into mathematically verifiable
+      policies that agents can’t break.
+    imageUrl: https://spectrum.ieee.org/media-library/abstract-flowchart-with-pixelated-neon-shapes.jpg?id=68805846&width=1245&height=700&coordinates=0%2C156%2C0%2C157
     categories:
       - Aws
       - Ai-agents
       - Ai-safety
       - Mathematical-model
     publishedAt: 2026-12-01T16:30:02.000Z
-    source: IEEE Spectrum — AI
-  - title: Exoskeletons lighten the load on muscles during standing and sitting,
-      review finds
-    url: https://techxplore.com/news/2026-12-exoskeletons-muscles.html
-    summary: Wearable exoskeletons are helping older people and people with physical
-      challenges stand and sit with less muscular effort, but there is room for
-      improvement, according to a systematic review published in the Journal of
-      Bionic Engineering. Dr. Rong Situ, senior lecturer in mechanical
-      engineering at James Cook University, and Ph.D. student Mimi Li
-      co-authored the paper in collaboration with Dr. Shou-Han Zhou at Cardiff
-      University and professor Xupeng Wang at Xi'an University of Technology in
-      China.
-    imageUrl: https://scx2.b-cdn.net/gfx/news/hires/2026/exoskeletons-make-a-st.jpg
-    categories:
-      - Robotics
-    publishedAt: 2026-12-01T15:40:01.000Z
-    source: TechXplore — Robotics
+    source: IEEE Spectrum — Computing & Chips
   - title: A tiny electronic device that learns like the brain could transform AI
     url: https://www.sciencedaily.com/releases/2026/11/261129014725.htm
     summary: Researchers have developed brain-inspired electronic components that
@@ -113,18 +101,6 @@ articles:
     categories: []
     publishedAt: 2026-12-01T12:25:47.000Z
     source: ScienceDaily — Robotics
-  - title: At MIT, Darío Gil SM ’00, PhD ’03 says, “we are in the middle of a
-      computing revolution”
-    url: https://news.mit.edu/2026/mit-dario-gil-says-we-are-middle-computing-revolution-1130
-    summary: “We are in the middle of a computing revolution that is going to
-      transform the practice of science and engineering in the United States and
-      the world,” said Darío Gil SM ’00, PhD ’03, U.S. Under Secretary for
-      Science at the U.S. Department of Energy, during the 2026 Nano Summit,
-      hosted by MIT.nano.
-    imageUrl: https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202611/mit-nanosummit-Anantha-%26-Dario.jpg?itok=395O37PH
-    categories: []
-    publishedAt: 2026-11-30T21:00:00.000Z
-    source: MIT Engineering
   - title: This bullet-stopping metal foam could make cars dramatically safer
     url: https://www.sciencedaily.com/releases/2026/11/261130004225.htm
     summary: A lightweight metal foam could revolutionize automotive safety, with
