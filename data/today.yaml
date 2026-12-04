@@ -1,34 +1,81 @@
-date: 2026-12-03
+date: 2026-12-04
 subject: Your Tech Digest
 intro: Curated news on AI, robotics, chips and engineering. Feel free to tweak
   this intro in data/today.yaml.
 articles:
-  - title: New Human Rights Complaint Targets OpenAI’s Emissions
-    url: https://www.wired.com/story/new-human-rights-complaint-targets-openais-emissions/
-    summary: A complaint filed to the United Nations includes an estimate that
-      OpenAI could be responsible for a medium-size country’s level of emissions
-      by 2030.
-    imageUrl: https://media.wired.com/photos/6b10607c8eb2493e59e273b7/191:100/w_1280,c_limit/OpenAI-Faces-Major-Complaint-UN-Business-2305723022.jpg
+  - title: Remotely operated water-driven robotic hand combines strength and
+      flexibility
+    url: https://techxplore.com/news/2026-12-remotely-driven-robotic-combines-strength.html
+    summary: A research team has developed a human-sized robotic hand operated
+      remotely through long, narrow water-filled tubes. The hand combines firm
+      grasping with an adjustable response to external movement, without sensors
+      or active electronics on the hand itself. The study has been accepted for
+      presentation at the 2026 IEEE-RAS 25th International Conference on
+      Humanoid Robots (Humanoids 2026) and is published on the arXiv preprint
+      server.
+    imageUrl: https://scx2.b-cdn.net/gfx/news/2026/remotely-operated-wate.jpg
+    categories:
+      - Robotics
+    publishedAt: 2026-12-04T05:00:04.000Z
+    source: TechXplore — Robotics
+  - title: Jensen Huang’s Story Keeps Changing
+    url: https://www.wired.com/story/jensen-huangs-story-keeps-changing/
+    summary: The Nvidia CEO spent three hours on Thursday trying to convince US
+      senators that he is neither dishonest nor dangerously naive.
+    imageUrl: https://media.wired.com/photos/6b0f3c3f04e6194498e45ac8/191:100/w_1280,c_limit/Model-Behavior-Jensen-Testifies-Business.jpg
+    categories:
+      - Business
+      - Business / Artificial Intelligence
+    publishedAt: 2026-12-03T22:13:08.000Z
+    source: WIRED (AI)
+  - title: Could AI be used to predict pregnancy complications?
+    url: https://news.mit.edu/2026/could-ai-be-used-predict-pregnancy-complications-1203
+    summary: The United States has the highest maternal mortality rate across
+      high-income nations. That number is especially pronounced in marginalized
+      groups across the U.S.
+    imageUrl: https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202611/mit-jameel-clinic-pregnancy.jpg?itok=em8t5xOp
+    categories: []
+    publishedAt: 2026-12-03T22:00:00.000Z
+    source: MIT Artificial Intelligence
+  - title: Computer scientists create 'reinforcement learning' model to prevent
+      network failures
+    url: https://techxplore.com/news/2026-12-scientists-network-failures.html
+    summary: "As artificial intelligence (AI) usage continues to grow exponentially,
+      the machine learning behind some AI technology still has a severe
+      limitation when dealing with complex systems: Methods for identifying
+      potential points of failure, known as critical nodes, are typically
+      designed for single use cases and are not generalizable."
+    imageUrl: https://scx2.b-cdn.net/gfx/news/hires/2026/network-node.jpg
+    categories:
+      - Artificial Intelligence
+    publishedAt: 2026-12-03T21:00:03.000Z
+    source: TechXplore — Computer Science
+  - title: The World Just Had Its Hottest Month on Record. That’s Not Even the Bad
+      News
+    url: https://www.wired.com/story/november-2026-hottest-month-on-record-yikes/
+    summary: You just lived through the first month 2 degrees Celsius warmer than
+      preindustrial times. But what’s more concerning is the extreme warming of
+      the past few years.
+    imageUrl: https://media.wired.com/photos/6b10dbbdfd99d71bc58f7e1f/191:100/w_1280,c_limit/science_earth_temperature_threshold.jpg
     categories:
       - Science
       - Science / Environment
-    publishedAt: 2026-12-03T00:00:00.000Z
-    source: WIRED (AI)
-  - title: Film editing tool flags split-second changes so editors can test more cuts
-    url: https://techxplore.com/news/2026-12-tool-flags-editors.html
-    summary: In making a film—whether it be a feature, a short documentary or even a
-      TikTok—a filmmaker must make hundreds, even thousands, of decisions
-      involving flow and storytelling. Macro-level decisions involving clip
-      selection and story arc shape the narrative, but there are myriad granular
-      choices to be made, such as when to cut from the speaker to the listener
-      or how long to hold a pause between lines. Holding a pause a beat longer
-      or cutting right before someone reacts can completely change how a moment
-      feels.
-    imageUrl: https://scx2.b-cdn.net/gfx/news/hires/2026/computational-tool-can.jpg
+    publishedAt: 2026-12-03T17:43:34.000Z
+    source: WIRED science
+  - title: AI Safety Has a Lot to Learn From Aviation
+    url: https://spectrum.ieee.org/ai-safety-aviation-lessons
+    summary: In a post on X (formerly Twitter) on 1 October, AI pioneer Andrej
+      Karpathy listed “thoughts, tips and tricks” for “trying to understand the
+      outputs of language models.” Among the tricks, Karpathy said he told large
+      language models (LLMs) he was working with to answer prompts using a
+      constrained form of English called ASD-STE100.
+    imageUrl: https://spectrum.ieee.org/media-library/airplane-over-circular-eye-shape-with-binary-numbers.jpg?id=68742040&width=1245&height=700&coordinates=0%2C364%2C0%2C364
     categories:
-      - Computing & Networks
-    publishedAt: 2026-12-02T20:40:11.000Z
-    source: TechXplore — Computer Science
+      - Safety
+      - Artificial-intelligence
+      - Aviation
+    publishedAt: 2026-12-03T16:00:02.000Z
+    source: IEEE Spectrum — AI
   - title: Protective casing for microbes may enable therapies for bacterial
       vaginosis, improving women’s health globally
     url: https://news.mit.edu/2026/protective-casing-microbes-may-enable-bacterial-vaginosis-therapies-1202
@@ -40,32 +87,6 @@ articles:
     categories: []
     publishedAt: 2026-12-02T19:00:00.000Z
     source: MIT Engineering
-  - title: The Proof That Shook Mathematics
-    url: https://spectrum.ieee.org/riemann-ai-proof
-    summary: "On 20 November, Anthropic mathematician Levent Alpöge announced that
-      he and Anthropic AI Claude had proven the Riemann hypothesis: one of the
-      most important open problems in mathematics. What followed was a mad rush
-      to post a competing entirely human-written proof, and a coffee- and
-      compute-fueled effort from the community to verify or not the mathematics
-      of both. Those 48 hours will go down as “one of the most dramatic events
-      in the history of mathematics,” says Carnegie Mellon University’s Jeremy
-      Avigad."
-    imageUrl: https://spectrum.ieee.org/media-library/crystallized-abstract-spirals-depicting-the-polar-graph-of-the-riemann-zeta-function.jpg?id=68753538&width=1245&height=700&coordinates=0%2C328%2C0%2C329
-    categories:
-      - Mathematics
-      - Ai
-      - Anthropic
-    publishedAt: 2026-12-02T16:00:01.000Z
-    source: IEEE Spectrum — AI
-  - title: Children, AI, and chatbots
-    url: https://news.mit.edu/2026/children-ai-and-chatbots-1201
-    summary: The recent Arthur Miller Lecture on Science and Ethics focused on
-      advances in children's toys with artificial intelligence capabilities and
-      the implications for childhood and society.
-    imageUrl: https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202611/mit-shass-ArthurMillerPanel.jpg?itok=qW94DEjJ
-    categories: []
-    publishedAt: 2026-12-01T22:00:00.000Z
-    source: MIT Artificial Intelligence
   - title: A new form of memory helps robots learn complex skills
     url: https://news.mit.edu/2026/new-form-memory-helps-robots-learn-complex-skills-1201
     summary: If “to err is human,” you could say robots are superhuman. They’re more
@@ -82,7 +103,7 @@ articles:
       from misbehaving. Amazon Web Services (AWS) is now unveiling a tool that
       turns developers’ plain-English rules into mathematically verifiable
       policies that agents can’t break.
-    imageUrl: https://spectrum.ieee.org/media-library/abstract-flowchart-with-pixelated-neon-shapes.jpg?id=68805846&width=1245&height=700&coordinates=0%2C156%2C0%2C157
+    imageUrl: https://spectrum.ieee.org/media-library/abstract-flowchart-with-pixelated-neon-shapes.jpg?id=68805846&width=1200&height=800&coordinates=156%2C0%2C156%2C0
     categories:
       - Aws
       - Ai-agents
