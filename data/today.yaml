@@ -1,8 +1,41 @@
-date: 2026-12-05
+date: 2026-12-06
 subject: Your Tech Digest
 intro: Curated news on AI, robotics, chips and engineering. Feel free to tweak
   this intro in data/today.yaml.
 articles:
+  - title: Tidal Is Building a Safe Haven From AI Music Slop
+    url: https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/
+    summary: Tidal is about to scrub 29 million AI-generated songs from its platform
+      and will ban any future uploads. It’s part of an effort to appease artists
+      and listeners.
+    imageUrl: https://media.wired.com/photos/6b12ed5d1894440aea0bcfeb/191:100/w_1280,c_limit/GettyImages-1245691514.jpg
+    categories:
+      - Gear
+      - Gear / Gear News and Events
+      - Gear / Products / Apps
+    publishedAt: 2026-12-06T12:00:00.000Z
+    source: WIRED (AI)
+  - title: A New Map Reveals That Empty Space Is far More Complex Than It Once Seemed
+    url: https://www.wired.com/story/a-new-map-reveals-that-empty-space-is-far-more-complex-than-it-once-seemed/
+    summary: Astronomers have largely ignored the interstellar medium, but new
+      research shows that this matter between stars—long assumed to be inert—is
+      constantly changing.
+    imageUrl: https://media.wired.com/photos/6b0fee200f68a2c8b8582e86/191:100/w_1280,c_limit/Mapping-ISM-cr.NASA-Lede.jpg
+    categories:
+      - Science
+      - Science / Space
+    publishedAt: 2026-12-06T10:30:00.000Z
+    source: WIRED science
+  - title: MIT scientists reveal the hidden death toll of America’s data centers
+    url: https://www.sciencedaily.com/releases/2026/11/261130075012.htm
+    summary: MIT researchers estimate that air pollution driven by data center
+      electricity demand contributed to 650 premature deaths across the United
+      States in 2023 alone. Surprisingly, communities hundreds of miles from
+      major data center hubs may face some of the greatest health risks.
+    imageUrl: https://www.sciencedaily.com/images/1920/aerial-view-of-massive-data-center-complex.webp
+    categories: []
+    publishedAt: 2026-12-05T22:38:35.000Z
+    source: ScienceDaily — Robotics
   - title: Amazon bets on trust to get businesses using AI agents
     url: https://techxplore.com/news/2026-12-amazon-businesses-ai-agents.html
     summary: Tech companies are promising that AI agents can now handle almost any
@@ -13,18 +46,6 @@ articles:
       - Business
     publishedAt: 2026-12-05T12:00:01.000Z
     source: TechXplore — AI & Machine Learning
-  - title: Scientists Found the Universe’s Oldest ‘Little Red Dot’ Yet. They Still
-      Don’t Know What It Is
-    url: https://www.wired.com/story/scientists-found-the-universes-oldest-little-red-dot-yet-they-still-dont-know-what-it-is/
-    summary: The James Webb Space Telescope has recorded many of these mysterious
-      spots, and finding the oldest ones might help uncover how these enigmatic
-      cosmic structures came to be.
-    imageUrl: https://media.wired.com/photos/6b11ee8d4b3d750af2b3abb7/191:100/w_1280,c_limit/potm2505a%20(1).jpg
-    categories:
-      - Science
-      - Science / Space
-    publishedAt: 2026-12-05T12:00:00.000Z
-    source: WIRED science
   - title: Digital twin could help robots blast rock more safely and precisely
     url: https://techxplore.com/news/2026-12-digital-twin-robots-blast-safely.html
     summary: Researchers have developed a digital-twin framework that could make
@@ -83,17 +104,6 @@ articles:
       - Agentic-ai
     publishedAt: 2026-12-04T14:00:01.000Z
     source: IEEE Spectrum — AI
-  - title: AI Kids Toys Are Close to Extinction This Christmas
-    url: https://www.wired.com/story/ai-kids-toys-are-close-to-extinction-this-christmas/
-    summary: Delisted on Amazon, soon to be banned in New York and California, and
-      pivoting toward the elderly, AI toy makers don’t have much holiday cheer
-      left.
-    imageUrl: https://media.wired.com/photos/6b129ae328b0476d76c8d5c7/191:100/w_1280,c_limit/GettyImages-2244624735.jpg
-    categories:
-      - Gear
-      - Gear / Gear News and Events
-    publishedAt: 2026-12-04T11:00:00.000Z
-    source: WIRED (AI)
   - title: Why the digital locks protecting modern life may not hold forever
     url: https://techxplore.com/news/2026-12-digital-modern-life.html
     summary: It's time to put a new lock on the digital door.
@@ -156,7 +166,7 @@ articles:
     imageUrl: https://www.sciencedaily.com/images/1920/brain-inspired-electronics-components.webp
     categories: []
     publishedAt: 2026-12-01T12:25:47.000Z
-    source: ScienceDaily — Robotics
+    source: ScienceDaily — Computer Science
   - title: Our 10 Favorite DIY Hands On Projects, 2026 Edition
     url: https://spectrum.ieee.org/hands-on-diy-2678501503
     summary: "It’s time to give you all another peek behind the curtain here at IEEE
