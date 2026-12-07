@@ -1,8 +1,63 @@
-date: 2026-12-06
+date: 2026-12-07
 subject: Your Tech Digest
 intro: Curated news on AI, robotics, chips and engineering. Feel free to tweak
   this intro in data/today.yaml.
 articles:
+  - title: Brazil Bets on Building Its Own AI Capabilities
+    url: https://spectrum.ieee.org/brazil-ai-supercomputers-llms
+    summary: Brazil has announced it would invest 2.3 billion reals (about US $410
+      million) into two projects to expand its computing capacity with the goal
+      of training and running its own AI systems.
+    imageUrl: https://spectrum.ieee.org/media-library/president-lula-of-brazil-holding-up-a-miniature-model-of-a-supercomputer.jpg?id=68840224&width=1245&height=700&coordinates=0%2C385%2C0%2C385
+    categories:
+      - Brazil
+      - Artificial-intelligence
+      - Supercomputers
+    publishedAt: 2026-12-07T14:00:01.000Z
+    source: IEEE Spectrum — AI
+  - title: What does it mean to be a scientist in a world with AI?
+    url: https://news.mit.edu/2026/demis-hassabis-what-does-it-mean-be-scientist-world-ai-1207
+    summary: In a future where increasingly sophisticated artificial intelligence
+      systems can rapidly solve even the most formidable scientific puzzles,
+      what will be the role of human researchers and research universities?
+    imageUrl: https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202612/MIT-Hassabis-Kornbluth-01-press.jpg?itok=voa8b4st
+    categories: []
+    publishedAt: 2026-12-07T14:00:00.000Z
+    source: MIT Artificial Intelligence
+  - title: Human babies are better than AI at learning language
+    url: https://techxplore.com/news/2026-12-human-babies-ai-language.html
+    summary: Can computers learn language as quickly as babies? That was the core
+      question explored at the recently completed fourth annual BabyLM
+      Challenge—a yearly olympiad for artificial intelligence (AI) models
+      trained on only as many words as a 10-year-old might have encountered
+      (roughly 100 million).
+    imageUrl: https://scx2.b-cdn.net/gfx/news/hires/2026/toddler-book.jpg
+    categories:
+      - Artificial Intelligence
+    publishedAt: 2026-12-07T13:54:27.000Z
+    source: TechXplore — AI & Machine Learning
+  - title: How a Secret Longevity Project in Bhutan Fell Apart
+    url: https://www.wired.com/story/bhutan-secret-longevity-project-fell-apart/
+    summary: The Gelephu Frontier was supposed to be a place where startups could
+      enjoy loose regulations and low taxes to test anti-aging treatments, but
+      it never got off the ground.
+    imageUrl: https://media.wired.com/photos/6b12d2e516e27269a0832e62/191:100/w_1280,c_limit/112726-Bhutan%20Bitcoin%20City.jpg
+    categories:
+      - Science
+      - Science / Biotech
+    publishedAt: 2026-12-07T12:00:00.000Z
+    source: WIRED science
+  - title: Physicists “squeeze” the largest object yet, approaching a quantum state
+    url: https://news.mit.edu/2026/physicists-squeeze-largest-object-yet-quantum-state-1207
+    summary: How most things move is bound by the laws of classical physics. But at
+      the scale of individual atoms and smaller, matter begins to follow a
+      different set of rules, not of classical physics, but of quantum
+      mechanics. Where exactly is the line between the two? And at what point is
+      an object more quantum than classical?
+    imageUrl: https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202612/MIT-quantum-oscillator-01-press.jpg?itok=xXrVfdka
+    categories: []
+    publishedAt: 2026-12-07T10:00:00.000Z
+    source: MIT Engineering
   - title: Tidal Is Building a Safe Haven From AI Music Slop
     url: https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/
     summary: Tidal is about to scrub 29 million AI-generated songs from its platform
@@ -15,17 +70,6 @@ articles:
       - Gear / Products / Apps
     publishedAt: 2026-12-06T12:00:00.000Z
     source: WIRED (AI)
-  - title: A New Map Reveals That Empty Space Is far More Complex Than It Once Seemed
-    url: https://www.wired.com/story/a-new-map-reveals-that-empty-space-is-far-more-complex-than-it-once-seemed/
-    summary: Astronomers have largely ignored the interstellar medium, but new
-      research shows that this matter between stars—long assumed to be inert—is
-      constantly changing.
-    imageUrl: https://media.wired.com/photos/6b0fee200f68a2c8b8582e86/191:100/w_1280,c_limit/Mapping-ISM-cr.NASA-Lede.jpg
-    categories:
-      - Science
-      - Science / Space
-    publishedAt: 2026-12-06T10:30:00.000Z
-    source: WIRED science
   - title: MIT scientists reveal the hidden death toll of America’s data centers
     url: https://www.sciencedaily.com/releases/2026/11/261130075012.htm
     summary: MIT researchers estimate that air pollution driven by data center
@@ -36,16 +80,6 @@ articles:
     categories: []
     publishedAt: 2026-12-05T22:38:35.000Z
     source: ScienceDaily — Robotics
-  - title: Amazon bets on trust to get businesses using AI agents
-    url: https://techxplore.com/news/2026-12-amazon-businesses-ai-agents.html
-    summary: Tech companies are promising that AI agents can now handle almost any
-      task, but security worries are keeping many businesses from trusting them
-      with real responsibility.
-    imageUrl: https://scx2.b-cdn.net/gfx/news/2026/amazon-web-services-aw.jpg
-    categories:
-      - Business
-    publishedAt: 2026-12-05T12:00:01.000Z
-    source: TechXplore — AI & Machine Learning
   - title: Digital twin could help robots blast rock more safely and precisely
     url: https://techxplore.com/news/2026-12-digital-twin-robots-blast-safely.html
     summary: Researchers have developed a digital-twin framework that could make
@@ -84,26 +118,6 @@ articles:
       - Humanoid-robots
     publishedAt: 2026-12-04T17:00:01.000Z
     source: IEEE Spectrum — Robotics
-  - title: Anthropic’s Claude Still Falls for Old Jailbreak Exploits
-    url: https://spectrum.ieee.org/anthropic-ipo-security
-    summary: "Last month, I was watching news of Anthropic’s initial public offering
-      with a mix of awe and trepidation. Awe because this was the biggest IPO in
-      history, valuing the company at a trillion and a half dollars; trepidation
-      because of my security concerns with chatbots in general, and Claude in
-      particular. Anthropic has consistently positioned itself as the
-      responsible, safety-conscious AI company. Yet in my professional
-      experience, it’s paid the same amount of attention to security issues with
-      its software as its competitors: approximately zero."
-    imageUrl: https://spectrum.ieee.org/media-library/photo-of-giant-ads-for-anthropic-loom-over-people-sitting-on-steps-outside-in-times-square.jpg?id=68770548&width=1245&height=700&coordinates=0%2C125%2C0%2C125
-    categories:
-      - Security
-      - Anthropic
-      - Ipo
-      - Cybersecurity-risks
-      - Large-language-models
-      - Agentic-ai
-    publishedAt: 2026-12-04T14:00:01.000Z
-    source: IEEE Spectrum — AI
   - title: Why the digital locks protecting modern life may not hold forever
     url: https://techxplore.com/news/2026-12-digital-modern-life.html
     summary: It's time to put a new lock on the digital door.
@@ -112,26 +126,6 @@ articles:
       - Security
     publishedAt: 2026-12-04T10:00:18.000Z
     source: TechXplore — Computer Science
-  - title: Could AI be used to predict pregnancy complications?
-    url: https://news.mit.edu/2026/could-ai-be-used-predict-pregnancy-complications-1203
-    summary: The United States has the highest maternal mortality rate across
-      high-income nations. That number is especially pronounced in marginalized
-      groups across the U.S.
-    imageUrl: https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202611/mit-jameel-clinic-pregnancy.jpg?itok=em8t5xOp
-    categories: []
-    publishedAt: 2026-12-03T22:00:00.000Z
-    source: MIT Artificial Intelligence
-  - title: Protective casing for microbes may enable therapies for bacterial
-      vaginosis, improving women’s health globally
-    url: https://news.mit.edu/2026/protective-casing-microbes-may-enable-bacterial-vaginosis-therapies-1202
-    summary: Beneficial bacteria offer a promising way to treat many diseases caused
-      by disruptions to the body’s microbiome. However, keeping these bacteria
-      stable throughout the manufacturing process and during transport has
-      proven a difficult challenge.
-    imageUrl: https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202612/MIT-Stabilized%20Lactobacillus-01-press.jpg?itok=swk2D4GS
-    categories: []
-    publishedAt: 2026-12-02T19:00:00.000Z
-    source: MIT Engineering
   - title: A new form of memory helps robots learn complex skills
     url: https://news.mit.edu/2026/new-form-memory-helps-robots-learn-complex-skills-1201
     summary: If “to err is human,” you could say robots are superhuman. They’re more
@@ -141,21 +135,6 @@ articles:
     categories: []
     publishedAt: 2026-12-01T21:35:00.000Z
     source: MIT Robotics
-  - title: AWS Bets Formal Logic Can Keep AI Agents in Line
-    url: https://spectrum.ieee.org/aws-greenlight-formal-logic-agents
-    summary: Companies are racing to deploy AI agents in everything from customer
-      service to software engineering, but there’s no reliable way to stop them
-      from misbehaving. Amazon Web Services (AWS) is now unveiling a tool that
-      turns developers’ plain-English rules into mathematically verifiable
-      policies that agents can’t break.
-    imageUrl: https://spectrum.ieee.org/media-library/abstract-flowchart-with-pixelated-neon-shapes.jpg?id=68805846&width=1245&height=700&coordinates=0%2C156%2C0%2C157
-    categories:
-      - Aws
-      - Ai-agents
-      - Ai-safety
-      - Mathematical-model
-    publishedAt: 2026-12-01T16:30:02.000Z
-    source: IEEE Spectrum — Computing & Chips
   - title: A tiny electronic device that learns like the brain could transform AI
     url: https://www.sciencedaily.com/releases/2026/11/261129014725.htm
     summary: Researchers have developed brain-inspired electronic components that
