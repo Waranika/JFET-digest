@@ -1,32 +1,65 @@
-date: 2026-12-11
+date: 2026-12-12
 subject: Your Tech Digest
 intro: Curated news on AI, robotics, chips and engineering. Feel free to tweak
   this intro in data/today.yaml.
 articles:
-  - title: Here’s How to Observe the Andromeda Galaxy This Weekend
-    url: https://www.wired.com/story/heres-how-to-observe-the-andromeda-galaxy-this-weekend/
-    summary: This time of year provides ideal conditions to observe our galactic
-      neighbor, which on dark nights such as those this weekend, can appear in
-      the sky as large as the full moon.
-    imageUrl: https://media.wired.com/photos/6b1c387a9bc60733f9990d5f/191:100/w_1280,c_limit/1085291334
+  - title: Forensic Analysis Reveals Chip Origins of Open-Weight AI Models
+    url: https://spectrum.ieee.org/ai-model-forensics-chip-origins
+    summary: Since the U.S. Department of Commerce restricted remote access to
+      advanced AI chips in November, U.S. chip firms must consider whether their
+      buyers might allow remote access to clients in China or Russia. But
+      requiring a license for remote access to powerful chips is one thing.
+      Enforcing where the chips are and who is using them is another.
+    imageUrl: https://spectrum.ieee.org/media-library/two-grids-of-multicolor-pixels-with-six-percent-of-their-patterns-matching-each-other.jpg?id=68899829&width=1245&height=700&coordinates=0%2C469%2C0%2C469
+    categories:
+      - Nvidia
+      - Ai-chips
+      - Computer-forensics
+      - Remote-access
+      - Blackwell
+    publishedAt: 2026-12-12T14:00:01.000Z
+    source: IEEE Spectrum — AI
+  - title: New plastic uses atomic chaos to block heat without sacrificing strength
+    url: https://www.sciencedaily.com/releases/2026/12/261209235654.htm
+    summary: Researchers have discovered a way to slow the movement of heat through
+      plastics by disrupting vibrations at the atomic level, creating a
+      flame-retardant material without sacrificing desirable mechanical
+      properties. The breakthrough could lead to advanced thermal insulation for
+      everything from spacesuits to energy-efficient homes.
+    imageUrl: https://www.sciencedaily.com/images/1920/thdbt.webp
+    categories: []
+    publishedAt: 2026-12-12T13:22:11.000Z
+    source: ScienceDaily — Engineering
+  - title: AI Security Risks Have Created a ‘Closing Window of Peril’
+    url: https://www.wired.com/story/kernel-panic-jen-easterly-ai-encryption-security/
+    summary: Former CISA chief Jen Easterly sits down with WIRED to reveal how she’s
+      thinking about this moment of hacks, outages, and fear.
+    imageUrl: https://media.wired.com/photos/67925ac5052044c5d6f2eda1/191:100/w_1280,c_limit/JENEASTERLY-DSC01886cl-3grn-4-2clcropsep.jpg
+    categories:
+      - Security
+      - Security / Cyberattacks and Hacks
+    publishedAt: 2026-12-12T13:00:00.000Z
+    source: WIRED (AI)
+  - title: ‘Zombie Planets’ Appear to Harbor Life, but That May Be an Illusion
+    url: https://www.wired.com/story/zombie-planets-appear-to-harbor-life-but-that-may-be-an-illusion/
+    summary: Gases considered signs of biological activity are a key tool in the
+      search for extraterrestrial life. However, a new study suggests that our
+      readings of a planet’s atmosphere can be deceiving.
+    imageUrl: https://media.wired.com/photos/6b1c397c19fa7afdd64a1314/191:100/w_1280,c_limit/trappist.jpg
     categories:
       - Science
       - Science / Space
-    publishedAt: 2026-12-11T19:24:02.000Z
+    publishedAt: 2026-12-12T12:00:00.000Z
     source: WIRED science
-  - title: Can cryptography keep pace with AI?
-    url: https://techxplore.com/news/2026-12-cryptography-pace-ai.html
-    summary: Every time we pay online, send a message or log in to a bank account,
-      we rely on cryptography to protect our information and verify who we are
-      communicating with. Many of these methods are based on mathematical
-      problems that are extremely difficult to solve. For example, a computer
-      can multiply two sufficiently large prime numbers almost instantly, but
-      recovering the original numbers from their product could take far longer
-      than a human lifetime.
-    imageUrl: https://scx2.b-cdn.net/gfx/news/hires/2026/encryption.jpg
+  - title: OpenAI launches new model amid growing calls to slow AI race
+    url: https://techxplore.com/news/2026-12-openai-ai.html
+    summary: ChatGPT maker OpenAI on Friday released a new model the company says is
+      more efficient at many types of tasks while also prioritizing safety, as
+      pressure mounts for the industry to slow down development.
+    imageUrl: https://scx2.b-cdn.net/gfx/news/hires/2026/openai-launches-new-mo.jpg
     categories:
-      - Security
-    publishedAt: 2026-12-11T19:20:01.000Z
+      - Artificial Intelligence
+    publishedAt: 2026-12-12T09:25:49.000Z
     source: TechXplore — AI & Machine Learning
   - title: AI beats humans at creative writing but has one surprising weakness
     url: https://www.sciencedaily.com/releases/2026/12/261209235637.htm
@@ -38,20 +71,6 @@ articles:
     categories: []
     publishedAt: 2026-12-11T12:54:29.000Z
     source: ScienceDaily — Robotics
-  - title: GERMINAL concludes successfully, advancing the integration of satellite
-      navigation and 5G connectivity
-    url: https://techxplore.com/news/2026-12-germinal-successfully-advancing-satellite-5g.html
-    summary: The growing number of connected devices and the increasing reliance on
-      accurate positioning services are creating new demands for navigation
-      technologies. From transportation and logistics to the internet of things
-      (IoT), applications increasingly require reliable positioning information,
-      even in environments where traditional satellite navigation signals may be
-      limited or unavailable.
-    imageUrl: https://scx2.b-cdn.net/gfx/news/hires/2026/germinal-concludes-suc.jpg
-    categories:
-      - Computing & Networks
-    publishedAt: 2026-12-11T12:40:02.000Z
-    source: TechXplore — Computer Science
   - title: This metal normally needs 1,800°F to restructure. Researchers did it at
       room temperature
     url: https://www.sciencedaily.com/releases/2026/12/261209060230.htm
@@ -64,18 +83,6 @@ articles:
     categories: []
     publishedAt: 2026-12-11T11:50:52.000Z
     source: ScienceDaily — Computer Science
-  - title: The Real Questions About America’s Chip War With China Are Getting Lost
-      in the Nvidia Spectacle
-    url: https://www.wired.com/story/the-nvidia-scandal-is-derailing-the-debate-over-us-chip-controls-on-china/
-    summary: Washington is outraged that advanced AI chips are being smuggled into
-      China. But there’s far less debate happening about why keeping them out
-      matters.
-    imageUrl: https://media.wired.com/photos/6b1afbc68bedcbea2e92c96b/191:100/w_1280,c_limit/Model-Behavior-What-People-Get-Wrong-About-Jensen-Scandal-Business.jpg
-    categories:
-      - Business
-      - Business / Artificial Intelligence
-    publishedAt: 2026-12-11T00:00:13.000Z
-    source: WIRED (AI)
   - title: "Q&A: Robotics—after a decade of action, looking ahead to interaction"
     url: https://techxplore.com/news/2026-12-qa-robotics-decade-action-interaction.html
     summary: Manipulation is a core problem that the next decade of robotics is
@@ -107,19 +114,6 @@ articles:
     categories: []
     publishedAt: 2026-12-10T05:00:00.000Z
     source: MIT Artificial Intelligence
-  - title: A tiny chip creates new colors of light and cracks a longstanding physics
-      problem
-    url: https://www.sciencedaily.com/releases/2026/12/261208005203.htm
-    summary: Researchers have created a tiny chip that reliably transforms a single
-      color of laser light into three entirely new colors. An ingenious
-      arrangement of microscopic rings overcomes a longstanding engineering
-      challenge without requiring active tuning or extra heating. The technology
-      could unlock more powerful and reliable light-based devices for quantum
-      computing, precision measurements, and optical computing.
-    imageUrl: https://www.sciencedaily.com/images/1920/new-chip-unlocks-color-conversion.webp
-    categories: []
-    publishedAt: 2026-12-09T12:04:16.000Z
-    source: ScienceDaily — Engineering
   - title: Following the question
     url: https://news.mit.edu/2026/following-the-question-ellen-roche-1207
     summary: When beginning a new graduate program, many students are excited to
