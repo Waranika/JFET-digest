@@ -1,8 +1,43 @@
-date: 2026-12-12
+date: 2026-12-13
 subject: Your Tech Digest
 intro: Curated news on AI, robotics, chips and engineering. Feel free to tweak
   this intro in data/today.yaml.
 articles:
+  - title: Time itself may have a tiny flaw that no clock can escape
+    url: https://www.sciencedaily.com/releases/2026/12/261212222916.htm
+    summary: "Physicists have uncovered a surprising possibility: time itself may be
+      inherently uncertain. Two unconventional quantum theories suggest that
+      tiny fluctuations in spacetime could impose a fundamental limit on the
+      precision of even the most perfect clock imaginable. Although these
+      fluctuations are far too small to affect modern timekeeping, they could
+      reveal a hidden connection between quantum mechanics and gravity."
+    imageUrl: https://www.sciencedaily.com/images/1920/alarm-clock-dissolving-flow-of-time.webp
+    categories: []
+    publishedAt: 2026-12-13T13:13:20.000Z
+    source: ScienceDaily — Engineering
+  - title: I Tried Google’s Nano Banana 3—and AI’s Editing Era Is Officially Here
+    url: https://www.wired.com/story/i-tried-google-nano-banana-3-and-ai-editing-era-is-officially-here/
+    summary: Google’s latest image model lets you adjust lighting, separate layers,
+      and edit text with surgical precision—making it easier than ever to pass
+      off synthetic tweaks as the real thing.
+    imageUrl: https://media.wired.com/photos/6b1bfebefeeff1257f911b54/191:100/w_1280,c_limit/Screenshot%202026-12-11%20at%2013.46.23.png
+    categories:
+      - Gear
+      - Gear / Gear News and Events
+    publishedAt: 2026-12-13T11:30:00.000Z
+    source: WIRED (AI)
+  - title: In the Hot Debate on the Origins of Life, Scientists May Have Been Asking
+      the Wrong Question
+    url: https://www.wired.com/story/in-the-hot-debate-on-the-origins-of-life-scientists-may-have-been-asking-the-wrong-question/
+    summary: “There’s nothing more exciting for a scientific field than a moment of
+      crisis,” said one origins-of-life expert. “That’s when I think
+      breakthroughs happen.”
+    imageUrl: https://media.wired.com/photos/6b1c78dd7cebfaba95c78c08/191:100/w_1280,c_limit/Origin-of-Life-cr.Mark-Belan-Lede.jpg
+    categories:
+      - Science
+      - Science / Environment
+    publishedAt: 2026-12-13T10:00:00.000Z
+    source: WIRED science
   - title: Forensic Analysis Reveals Chip Origins of Open-Weight AI Models
     url: https://spectrum.ieee.org/ai-model-forensics-chip-origins
     summary: Since the U.S. Department of Commerce restricted remote access to
@@ -19,38 +54,6 @@ articles:
       - Blackwell
     publishedAt: 2026-12-12T14:00:01.000Z
     source: IEEE Spectrum — AI
-  - title: New plastic uses atomic chaos to block heat without sacrificing strength
-    url: https://www.sciencedaily.com/releases/2026/12/261209235654.htm
-    summary: Researchers have discovered a way to slow the movement of heat through
-      plastics by disrupting vibrations at the atomic level, creating a
-      flame-retardant material without sacrificing desirable mechanical
-      properties. The breakthrough could lead to advanced thermal insulation for
-      everything from spacesuits to energy-efficient homes.
-    imageUrl: https://www.sciencedaily.com/images/1920/thdbt.webp
-    categories: []
-    publishedAt: 2026-12-12T13:22:11.000Z
-    source: ScienceDaily — Engineering
-  - title: AI Security Risks Have Created a ‘Closing Window of Peril’
-    url: https://www.wired.com/story/kernel-panic-jen-easterly-ai-encryption-security/
-    summary: Former CISA chief Jen Easterly sits down with WIRED to reveal how she’s
-      thinking about this moment of hacks, outages, and fear.
-    imageUrl: https://media.wired.com/photos/67925ac5052044c5d6f2eda1/191:100/w_1280,c_limit/JENEASTERLY-DSC01886cl-3grn-4-2clcropsep.jpg
-    categories:
-      - Security
-      - Security / Cyberattacks and Hacks
-    publishedAt: 2026-12-12T13:00:00.000Z
-    source: WIRED (AI)
-  - title: ‘Zombie Planets’ Appear to Harbor Life, but That May Be an Illusion
-    url: https://www.wired.com/story/zombie-planets-appear-to-harbor-life-but-that-may-be-an-illusion/
-    summary: Gases considered signs of biological activity are a key tool in the
-      search for extraterrestrial life. However, a new study suggests that our
-      readings of a planet’s atmosphere can be deceiving.
-    imageUrl: https://media.wired.com/photos/6b1c397c19fa7afdd64a1314/191:100/w_1280,c_limit/trappist.jpg
-    categories:
-      - Science
-      - Science / Space
-    publishedAt: 2026-12-12T12:00:00.000Z
-    source: WIRED science
   - title: OpenAI launches new model amid growing calls to slow AI race
     url: https://techxplore.com/news/2026-12-openai-ai.html
     summary: ChatGPT maker OpenAI on Friday released a new model the company says is
