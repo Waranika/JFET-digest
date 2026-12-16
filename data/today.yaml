@@ -1,43 +1,145 @@
-date: 2026-12-13
+date: 2026-12-16
 subject: Your Tech Digest
 intro: Curated news on AI, robotics, chips and engineering. Feel free to tweak
   this intro in data/today.yaml.
 articles:
-  - title: Time itself may have a tiny flaw that no clock can escape
-    url: https://www.sciencedaily.com/releases/2026/12/261212222916.htm
-    summary: "Physicists have uncovered a surprising possibility: time itself may be
-      inherently uncertain. Two unconventional quantum theories suggest that
-      tiny fluctuations in spacetime could impose a fundamental limit on the
-      precision of even the most perfect clock imaginable. Although these
-      fluctuations are far too small to affect modern timekeeping, they could
-      reveal a hidden connection between quantum mechanics and gravity."
-    imageUrl: https://www.sciencedaily.com/images/1920/alarm-clock-dissolving-flow-of-time.webp
-    categories: []
-    publishedAt: 2026-12-13T13:13:20.000Z
-    source: ScienceDaily — Engineering
-  - title: I Tried Google’s Nano Banana 3—and AI’s Editing Era Is Officially Here
-    url: https://www.wired.com/story/i-tried-google-nano-banana-3-and-ai-editing-era-is-officially-here/
-    summary: Google’s latest image model lets you adjust lighting, separate layers,
-      and edit text with surgical precision—making it easier than ever to pass
-      off synthetic tweaks as the real thing.
-    imageUrl: https://media.wired.com/photos/6b1bfebefeeff1257f911b54/191:100/w_1280,c_limit/Screenshot%202026-12-11%20at%2013.46.23.png
+  - title: Soft robotic sensor can feel a muscle tense or a tomato soften
+    url: https://techxplore.com/news/2026-12-soft-robotic-sensor-muscle-tense.html
+    summary: A gentle pinch can tell us a lot. Doctors use it to sense when
+      something is not quite right beneath the skin, and shoppers use it to
+      check whether fruit is ripe. Now, researchers from Japan have built a
+      soft, wearable robotic sensor that does the same thing and keeps doing it
+      for hours.
+    imageUrl: https://scx2.b-cdn.net/gfx/news/2026/a-robotic-pinch-wearab.jpg
+    categories:
+      - Electronics
+    publishedAt: 2026-12-15T20:00:10.000Z
+    source: TechXplore — Robotics
+  - title: Can AI models think creatively? Scientists fed them fake universes to
+      find out
+    url: https://techxplore.com/news/2026-12-ai-creatively-scientists-fed-fake.html
+    summary: Filling the gaps in our knowledge of the cosmos—from the origins of the
+      universe to the mysterious dark energy pulling it apart—requires not just
+      technological know-how and data but creativity and out-of-the-box
+      thinking. Is that something AI can provide, or is it too constrained by
+      its training data to come up with novel physics based on new observations
+      of the cosmos?
+    imageUrl: https://scx2.b-cdn.net/gfx/news/2026/can-ai-models-think-cr.jpg
+    categories:
+      - Artificial Intelligence
+    publishedAt: 2026-12-15T19:40:13.000Z
+    source: TechXplore — AI & Machine Learning
+  - title: Wireless link for future 6G networks hits 256 gigabits per second
+    url: https://techxplore.com/news/2026-12-wireless-link-future-6g-networks.html
+    summary: Researchers at Fraunhofer IAF have developed circuits and modules for
+      THz radio links based on the institute's proprietary InGaAs mHEMT
+      technology. As part of the Open6GHub, this technology was used to
+      demonstrate radio links at 287 and 300 GHz within the frequency range of
+      the IEEE 802.15.3d standard. In future 6G networks, THz radio links will
+      allow wireless data transmission at speeds exceeding 200 Gbit/s. In the
+      xG-RIC transfer hub, Fraunhofer IAF is continuing to develop the hardware
+      for real-world application scenarios.
+    imageUrl: https://scx2.b-cdn.net/gfx/news/2026/thz-modules-for-6g-mob.jpg
+    categories:
+      - Computing & Networks
+    publishedAt: 2026-12-15T16:40:08.000Z
+    source: TechXplore — Computer Science
+  - title: Science Corp. Is Making a ‘Living’ Brain Implant
+    url: https://www.wired.com/story/science-corp-living-brain-implant/
+    summary: The company is working on treating Parkinson’s disease with a device
+      that has living brain cells and electronic components.
+    imageUrl: https://media.wired.com/photos/6b2090899eb16f2016b15902/191:100/w_1280,c_limit/Science_Exclusive-%20Science%20Corp_v2.jpg
+    categories:
+      - Science
+      - Science / Biotech
+    publishedAt: 2026-12-15T16:00:00.000Z
+    source: WIRED science
+  - title: Chinese Startup Builds AI Micro-Models for 2G Phones, Small Robots
+    url: https://spectrum.ieee.org/tiny-ai-models-china-startup
+    summary: 3.4 billion people did not have access to mobile internet in 2025,
+      according to an estimate from the GSM Association, a mobile communications
+      industry group. Many of them are in lower-income countries, where an
+      entry-level phone can cost some people up to 44 percent of their monthly
+      income. For them, the first device capable of running AI models will not
+      be a US $1,000 phone.
+    imageUrl: https://spectrum.ieee.org/media-library/a-man-in-business-casual-attire-smiling-with-his-mouth-closed-while-holding-up-a-push-button-cellphone.jpg?id=68881257&width=1200&height=800&coordinates=0%2C196%2C0%2C196
+    categories:
+      - Artificial-intelligence
+      - China
+      - Ai-models
+      - Small-ai-models
+    publishedAt: 2026-12-15T13:00:01.000Z
+    source: IEEE Spectrum — AI
+  - title: Google’s Latest AI Model Let Me Strip My Selfie—and Yank the Briefs Down
+    url: https://www.wired.com/story/google-nano-banana-3-ai-model-let-me-strip-my-selfie-and-yank-the-briefs-down/
+    summary: With Google’s Nano Banana 3, I easily removed my pants in a photo,
+      sliding down the briefs to expose part of my pubic area—all while never
+      typing a single prompt.
+    imageUrl: https://media.wired.com/photos/6b206e22eb95fc872b8d09c6/191:100/w_1280,c_limit/Nano%20Banana%203%20Promo%20(Dark).png
     categories:
       - Gear
       - Gear / Gear News and Events
-    publishedAt: 2026-12-13T11:30:00.000Z
+      - Gear / Products / Apps
+    publishedAt: 2026-12-15T10:00:00.000Z
     source: WIRED (AI)
-  - title: In the Hot Debate on the Origins of Life, Scientists May Have Been Asking
-      the Wrong Question
-    url: https://www.wired.com/story/in-the-hot-debate-on-the-origins-of-life-scientists-may-have-been-asking-the-wrong-question/
-    summary: “There’s nothing more exciting for a scientific field than a moment of
-      crisis,” said one origins-of-life expert. “That’s when I think
-      breakthroughs happen.”
-    imageUrl: https://media.wired.com/photos/6b1c78dd7cebfaba95c78c08/191:100/w_1280,c_limit/Origin-of-Life-cr.Mark-Belan-Lede.jpg
+  - title: How TARSBOT Is Moving Embodied AI From Demonstrations to Factory Floors
+    url: https://spectrum.ieee.org/tarsbot-embodied-ai-factory-robots
+    summary: This article is brought to you by TARSBOT.
+    imageUrl: https://spectrum.ieee.org/media-library/humanoid-robots-with-multi-jointed-arms-assembling-components-in-a-high-tech-factory.png?id=68721547&width=1245&height=700&coordinates=0%2C66%2C0%2C67
     categories:
-      - Science
-      - Science / Environment
-    publishedAt: 2026-12-13T10:00:00.000Z
-    source: WIRED science
+      - Foundation-models
+      - Factory-automation
+      - Embodied-ai
+      - Robot-evaluation
+      - Industrial-robots
+      - Industrial-robotics
+    publishedAt: 2026-12-15T09:00:02.000Z
+    source: IEEE Spectrum — Robotics
+  - title: "Professor Emeritus C. Forbes Dewey Jr., remembered for fundamental
+      discoveries in cardiovascular biology, dies at 91 "
+    url: https://news.mit.edu/2026/professor-emeritus-c-forbes-dewey-jr-fundamental-discoveries-cardiovascular-biology-1214
+    summary: Professor Emeritus Clarence Forbes Dewey Jr., a pioneer in biomedical
+      fluid mechanics who helped build biomedical engineering into a discipline
+      of its own, died on Nov. 25 at the age of 91.
+    imageUrl: https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202612/mit-soe-faculty-obit-Clarence-Forbes-Dewey-Jr.jpg?itok=iIkTechn
+    categories: []
+    publishedAt: 2026-12-14T20:00:00.000Z
+    source: MIT Engineering
+  - title: Dan Huttenlocher to step down as dean of the MIT Schwarzman College of
+      Computing
+    url: https://news.mit.edu/2026/dan-huttenlocher-steps-down-dean-mit-schwarzman-college-computing-1214
+    summary: Dan Huttenlocher SM ’84, PhD ’88, the inaugural dean of the MIT
+      Schwarzman College of Computing, will be stepping down at the end of June.
+      Since arriving at MIT in August 2019, Huttenlocher has overseen the
+      development and operation of the college, helping position MIT as a leader
+      in an era when advances in computing and artificial intelligence are
+      rapidly reshaping the world.
+    imageUrl: https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202612/MIT-Huttenlocher-01-press.jpg?itok=7KcKWk_5
+    categories: []
+    publishedAt: 2026-12-14T18:00:00.000Z
+    source: MIT Artificial Intelligence
+  - title: Tiny wires that outperform copper could revolutionize computer chips
+    url: https://www.sciencedaily.com/releases/2026/12/261213004654.htm
+    summary: Stanford researchers have discovered that niobium phosphide becomes
+      better at conducting electricity as it shrinks, defying the limitations of
+      conventional copper wiring. The breakthrough could unlock a new generation
+      of smaller, more powerful, and energy-efficient computer chips.
+    imageUrl: https://www.sciencedaily.com/images/1920/nanoscale-wires-conduct-electricity.webp
+    categories: []
+    publishedAt: 2026-12-14T11:31:17.000Z
+    source: ScienceDaily — Robotics
+  - title: Diamonds aren’t forever at eight times the speed of sound
+    url: https://www.sciencedaily.com/releases/2026/12/261213035434.htm
+    summary: Scientists blasted a diamond composite with aluminum projectiles
+      traveling roughly 6,500 miles per hour and discovered an astonishing
+      transformation. Within microseconds, portions of the diamond converted
+      into graphite, which helped absorb and dissipate the energy of the impact.
+      This unexpected behavior could inspire a new generation of protective
+      materials capable of withstanding extreme conditions.
+    imageUrl: https://www.sciencedaily.com/images/1920/hypersonic-impact-experiment.webp
+    categories: []
+    publishedAt: 2026-12-14T04:16:38.000Z
+    source: ScienceDaily — Engineering
   - title: Forensic Analysis Reveals Chip Origins of Open-Weight AI Models
     url: https://spectrum.ieee.org/ai-model-forensics-chip-origins
     summary: Since the U.S. Department of Commerce restricted remote access to
@@ -53,50 +155,7 @@ articles:
       - Remote-access
       - Blackwell
     publishedAt: 2026-12-12T14:00:01.000Z
-    source: IEEE Spectrum — AI
-  - title: OpenAI launches new model amid growing calls to slow AI race
-    url: https://techxplore.com/news/2026-12-openai-ai.html
-    summary: ChatGPT maker OpenAI on Friday released a new model the company says is
-      more efficient at many types of tasks while also prioritizing safety, as
-      pressure mounts for the industry to slow down development.
-    imageUrl: https://scx2.b-cdn.net/gfx/news/hires/2026/openai-launches-new-mo.jpg
-    categories:
-      - Artificial Intelligence
-    publishedAt: 2026-12-12T09:25:49.000Z
-    source: TechXplore — AI & Machine Learning
-  - title: AI beats humans at creative writing but has one surprising weakness
-    url: https://www.sciencedaily.com/releases/2026/12/261209235637.htm
-    summary: Scientists have discovered that humans and AI bring surprisingly
-      complementary strengths to creative tasks, with AI boosting imagination
-      and humans preserving diversity. Working together, they achieved a balance
-      of creativity and originality that neither could match independently.
-    imageUrl: https://www.sciencedaily.com/images/1920/human-vs-artificial-intelligence-robot.webp
-    categories: []
-    publishedAt: 2026-12-11T12:54:29.000Z
-    source: ScienceDaily — Robotics
-  - title: This metal normally needs 1,800°F to restructure. Researchers did it at
-      room temperature
-    url: https://www.sciencedaily.com/releases/2026/12/261209060230.htm
-    summary: Researchers accidentally discovered that a tiny diamond tip can
-      restructure an extremely heat-resistant metal at room temperature,
-      accomplishing what normally requires intense heat. The breakthrough could
-      unlock new ways to repair materials and help advance the development of
-      next-generation microchips.
-    imageUrl: https://www.sciencedaily.com/images/1920/molybdenite-mos2-mineral-sample.webp
-    categories: []
-    publishedAt: 2026-12-11T11:50:52.000Z
-    source: ScienceDaily — Computer Science
-  - title: "Q&A: Robotics—after a decade of action, looking ahead to interaction"
-    url: https://techxplore.com/news/2026-12-qa-robotics-decade-action-interaction.html
-    summary: Manipulation is a core problem that the next decade of robotics is
-      poised to solve, according to leading researchers, but they argue that the
-      control approaches that enabled two-legged walking won't be enough on
-      their own.
-    imageUrl: https://scx2.b-cdn.net/gfx/news/2026/qa-roboticsafter-a-dec.jpg
-    categories:
-      - Robotics
-    publishedAt: 2026-12-10T21:00:04.000Z
-    source: TechXplore — Robotics
+    source: IEEE Spectrum — Computing & Chips
   - title: No GPS? No problem.
     url: https://news.mit.edu/2026/no-gps-no-problem-1210
     summary: On a recent fall morning, a briefcase-sized rover roamed around MIT,
@@ -108,26 +167,6 @@ articles:
     categories: []
     publishedAt: 2026-12-10T05:00:00.000Z
     source: MIT Robotics
-  - title: Reasoning system guides LLMs to choose the best problem-solving strategy
-    url: https://news.mit.edu/2026/reasoning-system-guides-llms-choose-best-problem-solving-strategy-1210
-    summary: A new system enables large language models (LLMs) to more effectively
-      solve complicated, real-world problems, by helping the model choose the
-      right tool for the task at hand.
-    imageUrl: https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202612/MIT-AlgoPilot-01-press.jpg?itok=1ZQNmnB0
-    categories: []
-    publishedAt: 2026-12-10T05:00:00.000Z
-    source: MIT Artificial Intelligence
-  - title: Following the question
-    url: https://news.mit.edu/2026/following-the-question-ellen-roche-1207
-    summary: When beginning a new graduate program, many students are excited to
-      engage in research, but find that the trajectory to homing in on their
-      true interests is not always linear. Professor Ellen Roche ensures that
-      students have the freedom to find their own path, while encouraging them
-      to pursue ideas grounded in real-world needs.
-    imageUrl: https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202611/mit-c2c-ellen-roche.jpg?itok=SQYMSc4i
-    categories: []
-    publishedAt: 2026-12-07T21:55:00.000Z
-    source: MIT Engineering
   - title: Our 10 Favorite DIY Hands On Projects, 2026 Edition
     url: https://spectrum.ieee.org/hands-on-diy-2678501503
     summary: "It’s time to give you all another peek behind the curtain here at IEEE
