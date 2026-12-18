@@ -1,123 +1,91 @@
-date: 2026-12-16
+date: 2026-12-18
 subject: Your Tech Digest
 intro: Curated news on AI, robotics, chips and engineering. Feel free to tweak
   this intro in data/today.yaml.
 articles:
-  - title: Soft robotic sensor can feel a muscle tense or a tomato soften
-    url: https://techxplore.com/news/2026-12-soft-robotic-sensor-muscle-tense.html
-    summary: A gentle pinch can tell us a lot. Doctors use it to sense when
-      something is not quite right beneath the skin, and shoppers use it to
-      check whether fruit is ripe. Now, researchers from Japan have built a
-      soft, wearable robotic sensor that does the same thing and keeps doing it
-      for hours.
-    imageUrl: https://scx2.b-cdn.net/gfx/news/2026/a-robotic-pinch-wearab.jpg
-    categories:
-      - Electronics
-    publishedAt: 2026-12-15T20:00:10.000Z
-    source: TechXplore — Robotics
-  - title: Can AI models think creatively? Scientists fed them fake universes to
-      find out
-    url: https://techxplore.com/news/2026-12-ai-creatively-scientists-fed-fake.html
-    summary: Filling the gaps in our knowledge of the cosmos—from the origins of the
-      universe to the mysterious dark energy pulling it apart—requires not just
-      technological know-how and data but creativity and out-of-the-box
-      thinking. Is that something AI can provide, or is it too constrained by
-      its training data to come up with novel physics based on new observations
-      of the cosmos?
-    imageUrl: https://scx2.b-cdn.net/gfx/news/2026/can-ai-models-think-cr.jpg
-    categories:
-      - Artificial Intelligence
-    publishedAt: 2026-12-15T19:40:13.000Z
-    source: TechXplore — AI & Machine Learning
-  - title: Wireless link for future 6G networks hits 256 gigabits per second
-    url: https://techxplore.com/news/2026-12-wireless-link-future-6g-networks.html
-    summary: Researchers at Fraunhofer IAF have developed circuits and modules for
-      THz radio links based on the institute's proprietary InGaAs mHEMT
-      technology. As part of the Open6GHub, this technology was used to
-      demonstrate radio links at 287 and 300 GHz within the frequency range of
-      the IEEE 802.15.3d standard. In future 6G networks, THz radio links will
-      allow wireless data transmission at speeds exceeding 200 Gbit/s. In the
-      xG-RIC transfer hub, Fraunhofer IAF is continuing to develop the hardware
-      for real-world application scenarios.
-    imageUrl: https://scx2.b-cdn.net/gfx/news/2026/thz-modules-for-6g-mob.jpg
-    categories:
-      - Computing & Networks
-    publishedAt: 2026-12-15T16:40:08.000Z
-    source: TechXplore — Computer Science
-  - title: Science Corp. Is Making a ‘Living’ Brain Implant
-    url: https://www.wired.com/story/science-corp-living-brain-implant/
-    summary: The company is working on treating Parkinson’s disease with a device
-      that has living brain cells and electronic components.
-    imageUrl: https://media.wired.com/photos/6b2090899eb16f2016b15902/191:100/w_1280,c_limit/Science_Exclusive-%20Science%20Corp_v2.jpg
+  - title: A Fusion Company Put Its Power Plant Design Through Peer Review
+    url: https://www.wired.com/story/fusion-startup-xcimer-energy-uses-lasers-to-create-power/
+    summary: Xcimer Energy plans to use lasers and molten salt to generate power.
+      Unusually, it’s releasing peer-reviewed papers detailing the science
+      behind its first proposed power plant.
+    imageUrl: https://media.wired.com/photos/6b2401b9a24b2adfd642360e/191:100/w_1280,c_limit/20260515-xcimer-006-scaled.jpg
     categories:
       - Science
-      - Science / Biotech
-    publishedAt: 2026-12-15T16:00:00.000Z
+      - Science / Physics and Math
+    publishedAt: 2026-12-18T10:00:00.000Z
     source: WIRED science
-  - title: Chinese Startup Builds AI Micro-Models for 2G Phones, Small Robots
-    url: https://spectrum.ieee.org/tiny-ai-models-china-startup
-    summary: 3.4 billion people did not have access to mobile internet in 2025,
-      according to an estimate from the GSM Association, a mobile communications
-      industry group. Many of them are in lower-income countries, where an
-      entry-level phone can cost some people up to 44 percent of their monthly
-      income. For them, the first device capable of running AI models will not
-      be a US $1,000 phone.
-    imageUrl: https://spectrum.ieee.org/media-library/a-man-in-business-casual-attire-smiling-with-his-mouth-closed-while-holding-up-a-push-button-cellphone.jpg?id=68881257&width=1200&height=800&coordinates=0%2C196%2C0%2C196
-    categories:
-      - Artificial-intelligence
-      - China
-      - Ai-models
-      - Small-ai-models
-    publishedAt: 2026-12-15T13:00:01.000Z
-    source: IEEE Spectrum — AI
-  - title: Google’s Latest AI Model Let Me Strip My Selfie—and Yank the Briefs Down
-    url: https://www.wired.com/story/google-nano-banana-3-ai-model-let-me-strip-my-selfie-and-yank-the-briefs-down/
-    summary: With Google’s Nano Banana 3, I easily removed my pants in a photo,
-      sliding down the briefs to expose part of my pubic area—all while never
-      typing a single prompt.
-    imageUrl: https://media.wired.com/photos/6b206e22eb95fc872b8d09c6/191:100/w_1280,c_limit/Nano%20Banana%203%20Promo%20(Dark).png
-    categories:
-      - Gear
-      - Gear / Gear News and Events
-      - Gear / Products / Apps
-    publishedAt: 2026-12-15T10:00:00.000Z
-    source: WIRED (AI)
-  - title: How TARSBOT Is Moving Embodied AI From Demonstrations to Factory Floors
-    url: https://spectrum.ieee.org/tarsbot-embodied-ai-factory-robots
-    summary: This article is brought to you by TARSBOT.
-    imageUrl: https://spectrum.ieee.org/media-library/humanoid-robots-with-multi-jointed-arms-assembling-components-in-a-high-tech-factory.png?id=68721547&width=1245&height=700&coordinates=0%2C66%2C0%2C67
-    categories:
-      - Foundation-models
-      - Factory-automation
-      - Embodied-ai
-      - Robot-evaluation
-      - Industrial-robots
-      - Industrial-robotics
-    publishedAt: 2026-12-15T09:00:02.000Z
-    source: IEEE Spectrum — Robotics
-  - title: "Professor Emeritus C. Forbes Dewey Jr., remembered for fundamental
-      discoveries in cardiovascular biology, dies at 91 "
-    url: https://news.mit.edu/2026/professor-emeritus-c-forbes-dewey-jr-fundamental-discoveries-cardiovascular-biology-1214
-    summary: Professor Emeritus Clarence Forbes Dewey Jr., a pioneer in biomedical
-      fluid mechanics who helped build biomedical engineering into a discipline
-      of its own, died on Nov. 25 at the age of 91.
-    imageUrl: https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202612/mit-soe-faculty-obit-Clarence-Forbes-Dewey-Jr.jpg?itok=iIkTechn
+  - title: Gang Chen delivers 2026 Dresselhaus Lecture on thermal materials research
+    url: https://news.mit.edu/2026/gang-chen-delivers-dresselhaus-lecture-thermal-materials-1217
+    summary: “Thermoelectrics is such a hard problem,” said Gang Chen, the Carl
+      Richard Soderberg Professor of Power Engineering, at the 2026 Dresselhaus
+      Lecture, held in the filled 10-250 auditorium at MIT and organized by
+      MIT.nano. “There’s the electronic part and there’s the thermal part,” and
+      they need to be optimized together. “That optimization is so hard.”
+    imageUrl: https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202612/gang-chen-mit-dresselhaus-lecture-00.JPG?itok=a21lP89e
     categories: []
-    publishedAt: 2026-12-14T20:00:00.000Z
+    publishedAt: 2026-12-17T21:40:00.000Z
     source: MIT Engineering
-  - title: Dan Huttenlocher to step down as dean of the MIT Schwarzman College of
-      Computing
-    url: https://news.mit.edu/2026/dan-huttenlocher-steps-down-dean-mit-schwarzman-college-computing-1214
-    summary: Dan Huttenlocher SM ’84, PhD ’88, the inaugural dean of the MIT
-      Schwarzman College of Computing, will be stepping down at the end of June.
-      Since arriving at MIT in August 2019, Huttenlocher has overseen the
-      development and operation of the college, helping position MIT as a leader
-      in an era when advances in computing and artificial intelligence are
-      rapidly reshaping the world.
-    imageUrl: https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202612/MIT-Huttenlocher-01-press.jpg?itok=7KcKWk_5
+  - title: To adapt an AI model to a small device, keep its training notes concise
+    url: https://news.mit.edu/2026/to-adapt-ai-model-to-small-device-keep-training-notes-concise-1217
+    summary: Imagine trying to run artificial intelligence models directly on a
+      device with very limited computing power, like a smartphone or health
+      wearable. It needs to respond in real-time, so instead of training it in
+      the cloud, you have to do that on-device, where it takes up many gigabytes
+      (GBs). The likely result is an out-of-memory error.
+    imageUrl: https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202612/MIT-csail-LARS2.jpg?itok=LHTQrmIf
     categories: []
-    publishedAt: 2026-12-14T18:00:00.000Z
+    publishedAt: 2026-12-17T21:00:00.000Z
     source: MIT Artificial Intelligence
+  - title: Could Hardwired Hardware Pause Frontier AI Development?
+    url: https://spectrum.ieee.org/hardwired-pause-ai-frontier-models
+    summary: In 2023, an open letter calling for a six-month halt to training the
+      most powerful AI models was published. It was signed by thousands of
+      people, including Turing Award winner Yoshua Bengio and Apple co-founder
+      Steve Wozniak. Nothing came of it.
+    imageUrl: https://spectrum.ieee.org/media-library/conceptual-illustration-of-a-computer-chip-glitching-against-a-dark-background-of-digital-static.jpg?id=68770359&width=1245&height=700&coordinates=0%2C260%2C0%2C261
+    categories:
+      - Frontier-models
+      - Artificial-intelligence
+      - Ai-models
+      - Ai-chips
+    publishedAt: 2026-12-17T14:00:01.000Z
+    source: IEEE Spectrum — AI
+  - title: "From waste to walls: Growing buildings out of seaweed "
+    url: https://news.mit.edu/2026/waste-walls-growing-buildings-out-seaweed-1217
+    summary: As oceans warm, seaweed is piling up on coastlines worldwide. At the
+      same time, the construction industry continues to extract resources, emit
+      carbon, and create waste, calling for new ways of building that use far
+      less material to enclose far more space.
+    imageUrl: https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202611/mit-medialab-electrospun.jpg?itok=QqUGev0I
+    categories: []
+    publishedAt: 2026-12-17T05:00:00.000Z
+    source: MIT Robotics
+  - title: The Solution to AI Slop Code May Be Formal Verification
+    url: https://spectrum.ieee.org/formal-verification-code
+    summary: Step aside, vibe coding—software has entered its “vericoding” era.
+    imageUrl: https://spectrum.ieee.org/media-library/a-map-of-countless-plotted-and-connected-points-resembling-a-sky-of-stars.jpg?id=68941510&width=1200&height=800&coordinates=120%2C0%2C120%2C0
+    categories:
+      - Software-engineering
+      - Ai
+      - Formalization
+      - Cybersecurity
+    publishedAt: 2026-12-16T16:00:02.000Z
+    source: IEEE Spectrum — Computing & Chips
+  - title: Ping-Pong Robot Is a Breakthrough for Humanoids
+    url: https://spectrum.ieee.org/ping-pong-humanoid-robot
+    summary: The first humanoid robot that plays table tennis relying solely on
+      onboard cameras in a breakthrough demonstration that could pave the way
+      for massive cost reductions in humanoid robot deployments. The new
+      capability could also vastly expand the range of environments and the
+      scope of tasks humanoids could perform, enabling deployments in disaster
+      zones, warehouses, or as household help.
+    imageUrl: https://spectrum.ieee.org/media-library/a-humanoid-robot-with-several-head-mounted-cameras-holding-a-ping-pong-paddle-in-its-hand.jpg?id=68888098&width=1245&height=700&coordinates=0%2C469%2C0%2C469
+    categories:
+      - Table-tennis
+      - Robotics
+      - Humanoid-robots
+    publishedAt: 2026-12-16T15:00:02.000Z
+    source: IEEE Spectrum — Robotics
   - title: Tiny wires that outperform copper could revolutionize computer chips
     url: https://www.sciencedaily.com/releases/2026/12/261213004654.htm
     summary: Stanford researchers have discovered that niobium phosphide becomes
@@ -140,33 +108,6 @@ articles:
     categories: []
     publishedAt: 2026-12-14T04:16:38.000Z
     source: ScienceDaily — Engineering
-  - title: Forensic Analysis Reveals Chip Origins of Open-Weight AI Models
-    url: https://spectrum.ieee.org/ai-model-forensics-chip-origins
-    summary: Since the U.S. Department of Commerce restricted remote access to
-      advanced AI chips in November, U.S. chip firms must consider whether their
-      buyers might allow remote access to clients in China or Russia. But
-      requiring a license for remote access to powerful chips is one thing.
-      Enforcing where the chips are and who is using them is another.
-    imageUrl: https://spectrum.ieee.org/media-library/two-grids-of-multicolor-pixels-with-six-percent-of-their-patterns-matching-each-other.jpg?id=68899829&width=1245&height=700&coordinates=0%2C469%2C0%2C469
-    categories:
-      - Nvidia
-      - Ai-chips
-      - Computer-forensics
-      - Remote-access
-      - Blackwell
-    publishedAt: 2026-12-12T14:00:01.000Z
-    source: IEEE Spectrum — Computing & Chips
-  - title: No GPS? No problem.
-    url: https://news.mit.edu/2026/no-gps-no-problem-1210
-    summary: On a recent fall morning, a briefcase-sized rover roamed around MIT,
-      equipped only with an aerial image of the campus and an onboard camera.
-      The rover was working to pinpoint its location based on what it saw at
-      ground level. As it meandered along a sidewalk and doubled back around, it
-      correctly locked in on its coordinates — all without the help of GPS.
-    imageUrl: https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202612/MIT-Meridian-01-press.jpg?itok=ZdzZu3fz
-    categories: []
-    publishedAt: 2026-12-10T05:00:00.000Z
-    source: MIT Robotics
   - title: Our 10 Favorite DIY Hands On Projects, 2026 Edition
     url: https://spectrum.ieee.org/hands-on-diy-2678501503
     summary: "It’s time to give you all another peek behind the curtain here at IEEE
