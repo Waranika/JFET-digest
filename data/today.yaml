@@ -1,41 +1,87 @@
-date: 2026-12-18
+date: 2026-12-19
 subject: Your Tech Digest
 intro: Curated news on AI, robotics, chips and engineering. Feel free to tweak
   this intro in data/today.yaml.
 articles:
-  - title: A Fusion Company Put Its Power Plant Design Through Peer Review
-    url: https://www.wired.com/story/fusion-startup-xcimer-energy-uses-lasers-to-create-power/
-    summary: Xcimer Energy plans to use lasers and molten salt to generate power.
-      Unusually, it’s releasing peer-reviewed papers detailing the science
-      behind its first proposed power plant.
-    imageUrl: https://media.wired.com/photos/6b2401b9a24b2adfd642360e/191:100/w_1280,c_limit/20260515-xcimer-006-scaled.jpg
+  - title: Floating data center will operate off Norway to show how offshore wind
+      could power AI
+    url: https://techxplore.com/news/2026-12-center-norway-offshore-power-ai.html
+    summary: A floating data center powered by a wind turbine will operate off
+      Norway's coast in an effort to show how offshore wind can help meet
+      surging demand for electricity from artificial intelligence.
+    imageUrl: https://scx2.b-cdn.net/gfx/news/hires/2026/climate-offshore-wind.jpg
+    categories:
+      - Energy
+    publishedAt: 2026-12-18T19:00:04.000Z
+    source: TechXplore — Computer Science
+  - title: "Faster than a snap: Robot leg reacts up to 1,000 times faster than nature"
+    url: https://techxplore.com/news/2026-12-faster-snap-robot-leg-reacts.html
+    summary: Snap your fingers. That took about 7 milliseconds. Now, if you blink
+      your eyes, another 150 milliseconds will pass. In a fifth of a
+      millisecond, a new robot leg from roboticists at the Max Planck Institute
+      for Intelligent Systems (MPI-IS) uses bioinspired circuitry to decide how
+      hard to hit the ground.
+    imageUrl: https://scx2.b-cdn.net/gfx/news/hires/2026/faster-than-a-snap-rob.jpg
+    categories:
+      - Robotics
+    publishedAt: 2026-12-18T17:20:08.000Z
+    source: TechXplore — Robotics
+  - title: Four MIT students named 2027 Marshall Scholars
+    url: https://news.mit.edu/2026/four-mit-students-named-2027-marshall-scholars-1218
+    summary: Four MIT seniors — Michael Ewing, Deeksha Kumaresh, Annabel Tiong, and
+      Manuel Tsoukatos — have been awarded Marshall Scholarships to pursue
+      graduate studies in the United Kingdom. Funded by the British government,
+      the highly competitive scholarship gives exceptional young American
+      scholars the opportunity to pursue advanced degrees in any subject at any
+      university in the U.K. Up to 50 scholarships are granted each year.
+    imageUrl: https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202612/mit-2026-Marshall-scholars.jpg?itok=WTL-rca6
+    categories: []
+    publishedAt: 2026-12-18T17:00:00.000Z
+    source: MIT Engineering
+  - title: Concerto Biosciences is tapping into the power of microbial communities
+    url: https://news.mit.edu/2026/concerto-biosciences-tapping-into-power-microbial-communities-1218
+    summary: To study the function of microbes, scientists often isolate them in a
+      lab and see how they behave under different conditions. But microbes
+      rarely exist in isolation in nature. A single droplet of ocean water or a
+      swab from your skin will produce hundreds to thousands of different
+      microbial strains, which act differently in a community than they do
+      alone.
+    imageUrl: https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202612/MIT_Concerto-Bio-01-press.jpg?itok=oFdPHHfu
+    categories: []
+    publishedAt: 2026-12-18T16:00:00.000Z
+    source: MIT Artificial Intelligence
+  - title: A Kill Switch for AI Chips Is a Security Nightmare
+    url: https://www.wired.com/story/a-kill-switch-for-ai-chips-is-a-security-nightmare/
+    summary: The US government is considering a mandate that would brick AI chips if
+      they cross into blacklisted territories. Security experts (and Nvidia)
+      hate the idea.
+    imageUrl: https://media.wired.com/photos/6b24834a4d7c4c8e68ef2f4f/191:100/w_1280,c_limit/Backchannel-Chips-Lutnick-Business-2309636392.jpg
+    categories:
+      - Business
+      - Business / Tech Culture
+    publishedAt: 2026-12-18T16:00:00.000Z
+    source: WIRED (AI)
+  - title: AI could spot early signs of Alzheimer’s in under a minute
+    url: https://www.sciencedaily.com/releases/2026/12/261215225746.htm
+    summary: Scientists are developing an AI-powered screening tool that could
+      uncover hidden signs of dementia and Alzheimer’s disease simply by
+      analyzing how people speak. The technology could detect subtle cognitive
+      changes in under a minute, potentially years before conventional screening
+      methods.
+    imageUrl: https://www.sciencedaily.com/images/1920/brain-scan-glitch-disease.webp
+    categories: []
+    publishedAt: 2026-12-18T12:53:19.000Z
+    source: ScienceDaily — Robotics
+  - title: "The Physics Behind How Sandworms in ‘Dune: Part Three’ Traverse the
+      Arrakis Desert"
+    url: https://www.wired.com/story/physics-behind-dune-part-three-sandworms-traverse-arrakis/
+    summary: Sand and water have more in common than you may think.
+    imageUrl: https://media.wired.com/photos/6b21be118c4d5bb2fd131b67/191:100/w_1280,c_limit/Physics-of-Dune-Worm-Science-MCDDUNE_WB022.jpg
     categories:
       - Science
       - Science / Physics and Math
-    publishedAt: 2026-12-18T10:00:00.000Z
+    publishedAt: 2026-12-18T11:30:00.000Z
     source: WIRED science
-  - title: Gang Chen delivers 2026 Dresselhaus Lecture on thermal materials research
-    url: https://news.mit.edu/2026/gang-chen-delivers-dresselhaus-lecture-thermal-materials-1217
-    summary: “Thermoelectrics is such a hard problem,” said Gang Chen, the Carl
-      Richard Soderberg Professor of Power Engineering, at the 2026 Dresselhaus
-      Lecture, held in the filled 10-250 auditorium at MIT and organized by
-      MIT.nano. “There’s the electronic part and there’s the thermal part,” and
-      they need to be optimized together. “That optimization is so hard.”
-    imageUrl: https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202612/gang-chen-mit-dresselhaus-lecture-00.JPG?itok=a21lP89e
-    categories: []
-    publishedAt: 2026-12-17T21:40:00.000Z
-    source: MIT Engineering
-  - title: To adapt an AI model to a small device, keep its training notes concise
-    url: https://news.mit.edu/2026/to-adapt-ai-model-to-small-device-keep-training-notes-concise-1217
-    summary: Imagine trying to run artificial intelligence models directly on a
-      device with very limited computing power, like a smartphone or health
-      wearable. It needs to respond in real-time, so instead of training it in
-      the cloud, you have to do that on-device, where it takes up many gigabytes
-      (GBs). The likely result is an out-of-memory error.
-    imageUrl: https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202612/MIT-csail-LARS2.jpg?itok=LHTQrmIf
-    categories: []
-    publishedAt: 2026-12-17T21:00:00.000Z
-    source: MIT Artificial Intelligence
   - title: Could Hardwired Hardware Pause Frontier AI Development?
     url: https://spectrum.ieee.org/hardwired-pause-ai-frontier-models
     summary: In 2023, an open letter calling for a six-month halt to training the
@@ -63,7 +109,7 @@ articles:
   - title: The Solution to AI Slop Code May Be Formal Verification
     url: https://spectrum.ieee.org/formal-verification-code
     summary: Step aside, vibe coding—software has entered its “vericoding” era.
-    imageUrl: https://spectrum.ieee.org/media-library/a-map-of-countless-plotted-and-connected-points-resembling-a-sky-of-stars.jpg?id=68941510&width=1200&height=800&coordinates=120%2C0%2C120%2C0
+    imageUrl: https://spectrum.ieee.org/media-library/a-map-of-countless-plotted-and-connected-points-resembling-a-sky-of-stars.jpg?id=68941510&width=1245&height=700&coordinates=0%2C120%2C0%2C120
     categories:
       - Software-engineering
       - Ai
@@ -79,7 +125,7 @@ articles:
       capability could also vastly expand the range of environments and the
       scope of tasks humanoids could perform, enabling deployments in disaster
       zones, warehouses, or as household help.
-    imageUrl: https://spectrum.ieee.org/media-library/a-humanoid-robot-with-several-head-mounted-cameras-holding-a-ping-pong-paddle-in-its-hand.jpg?id=68888098&width=1245&height=700&coordinates=0%2C469%2C0%2C469
+    imageUrl: https://spectrum.ieee.org/media-library/a-humanoid-robot-with-several-head-mounted-cameras-holding-a-ping-pong-paddle-in-its-hand.jpg?id=68888098&width=2000&height=1500&coordinates=0%2C0%2C0%2C0
     categories:
       - Table-tennis
       - Robotics
@@ -95,7 +141,7 @@ articles:
     imageUrl: https://www.sciencedaily.com/images/1920/nanoscale-wires-conduct-electricity.webp
     categories: []
     publishedAt: 2026-12-14T11:31:17.000Z
-    source: ScienceDaily — Robotics
+    source: ScienceDaily — Computer Science
   - title: Diamonds aren’t forever at eight times the speed of sound
     url: https://www.sciencedaily.com/releases/2026/12/261213035434.htm
     summary: Scientists blasted a diamond composite with aluminum projectiles
