@@ -1,110 +1,92 @@
-date: 2026-12-22
+date: 2026-12-23
 subject: Your Tech Digest
 intro: Curated news on AI, robotics, chips and engineering. Feel free to tweak
   this intro in data/today.yaml.
 articles:
-  - title: Audiences Don’t Want AI. Hollywood Should Listen to Them
-    url: https://www.wired.com/story/expired-tired-wired-hollywood-ai/
-    summary: "Some of 2026’s biggest movies at the box office—The Odyssey,
-      Backrooms, Dune: Part Three—looked nothing like the slop filling social
-      media feeds. Filmmakers should take note."
-    imageUrl: https://media.wired.com/photos/6b230a3c937e836bbabb52b7/191:100/w_1280,c_limit/Practical%20effects%20final.jpg
-    categories:
-      - Culture
-      - Culture / Movies
-    publishedAt: 2026-12-22T11:00:00.000Z
-    source: WIRED (AI)
-  - title: MIT engineers use AI to reduce wear and tear in green hydrogen production
-    url: https://news.mit.edu/2026/mit-engineers-use-ai-reduce-wear-and-tear-green-hydrogen-production-1222
-    summary: Hydrogen made from clean electricity could help decarbonize
-      high-emissions sectors like transportation, steelmaking, and fertilizer
-      production.
-    imageUrl: https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202612/MIT-Hydrogen-Scheduling-01-press.jpg?itok=xQaqdHJe
-    categories: []
-    publishedAt: 2026-12-22T10:00:00.000Z
-    source: MIT Artificial Intelligence
-  - title: OpenAI offers some partners advanced AI models unavailable to public
-    url: https://techxplore.com/news/2026-12-openai-partners-advanced-ai-unavailable.html
-    summary: OpenAI announced on Monday a new program called Voyager that gives
-      select partners access to artificial intelligence (AI) models that are
-      more advanced than what it offers publicly to customers.
-    imageUrl: https://scx2.b-cdn.net/gfx/news/2026/openai-is-offering-som.jpg
-    categories:
-      - Business
-    publishedAt: 2026-12-22T08:30:01.000Z
-    source: TechXplore — AI & Machine Learning
-  - title: What’s the Winter Solstice? Celebrations, Science, Livestream
-    url: https://www.wired.com/story/winter-solstice/
-    summary: Here’s what happens on the longest night of the year—in the solar
-      system and across different cultures here on Earth.
-    imageUrl: https://media.wired.com/photos/63a0c31c0a562a39f7bea578/191:100/w_1280,c_limit/Winter-Solstice-Explainer-2022-Gear-GettyImages-1298273261.jpg
+  - title: A Former Student Tricked Me for a New York Times Story About AI. He
+      Missed the Point
+    url: https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai/
+    summary: The conversation around artificial intelligence and higher education
+      shouldn’t just be about cheating.
+    imageUrl: https://media.wired.com/photos/6b25c9d3442f1ff617e83b35/191:100/w_1280,c_limit/Science_A%20Former%20Student%20Tricked%20Me%20for%20a%20New%20York%20Times%20Story.%20But%20He%20Missed%20the%20Point_v2.jpg
     categories:
       - Science
-      - Science / Space
-    publishedAt: 2026-12-21T11:30:00.000Z
-    source: WIRED science
-  - title: Brain adapts to robotic 'Third Thumb' almost instantly, study finds
-    url: https://techxplore.com/news/2026-12-brain-robotic-thumb-instantly.html
-    summary: The brain can incorporate sensory information from an extra robotic
-      thumb into its existing "map" of the body almost immediately, researchers
-      have shown, demonstrating its extraordinary adaptability.
-    imageUrl: https://scx2.b-cdn.net/gfx/news/hires/2026/brain-adapts-to-roboti.jpg
+      - Business
+      - Business / Artificial Intelligence
+    publishedAt: 2026-12-23T10:30:00.000Z
+    source: WIRED (AI)
+  - title: MIT community members elected to the National Academy of Inventors for 2026
+    url: https://news.mit.edu/2026/mit-community-members-elected-national-academy-inventors-1222
+    summary: The National Academy of Inventors (NAI) has named 15 MIT affiliates as
+      members of the 2026 Class of NAI Fellows. They include Juejun Hu, an MIT
+      professor in the Department of Materials Science and Engineering (DMSE),
+      and Dina Katabi, an MIT professor in the Department of Electrical
+      Engineering and Computer Science (EECS), as well as 13 additional MIT
+      alumni. NAI fellowship is the highest professional distinction awarded
+      solely to inventors.
+    imageUrl: https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202612/hu-katabi-nai-2026.png?itok=-i-N7WdB
+    categories: []
+    publishedAt: 2026-12-22T20:15:00.000Z
+    source: MIT Artificial Intelligence
+  - title: Do more satellites mean better internet? Researchers derive a formula for
+      optimal satellite density
+    url: https://techxplore.com/news/2026-12-satellites-internet-derive-formula-optimal.html
+    summary: Launching more satellites does not necessarily mean better internet
+      service. When too many satellites are deployed, their signals can
+      interfere with one another, degrading communication quality. A team of
+      researchers from three South Korean universities has developed a
+      mathematical method for determining the optimal satellite density to
+      maximize network performance. The method could help reduce unnecessary
+      satellite launches while supporting reliable internet access in
+      mountainous regions, at sea and on board aircraft.
+    imageUrl: https://scx2.b-cdn.net/gfx/news/hires/2022/satellites-1.jpg
+    categories:
+      - Computing & Networks
+    publishedAt: 2026-12-22T17:40:12.000Z
+    source: TechXplore — Computer Science
+  - title: AI’s Next New Thing Could Be an Old Idea
+    url: https://spectrum.ieee.org/recurrent-neural-network
+    summary: In 2017, a paper transformed the AI industry by introducing the
+      transformer. This software building block is now central to large language
+      models and therefore chatbots (it’s the T in ChatGPT). At the time, the
+      standard for processing data sequences such as text was a method called
+      recurrence. According to that 2017 paper, transformers allowed for
+      “dispensing with recurrence…entirely.” But recently, something surprising
+      has happened. Recurrence has made a recurrence.
+    imageUrl: https://spectrum.ieee.org/media-library/diagram-of-neural-network-layers-and-attention-matrix-with-colored-shapes-and-squares.png?id=68941140&width=1245&height=700&coordinates=0%2C150%2C0%2C151
+    categories:
+      - Large-language-models
+      - Recurrent-neural-networks
+      - Chatbots
+      - Neural-networks
+    publishedAt: 2026-12-22T14:00:01.000Z
+    source: IEEE Spectrum — AI
+  - title: Research on ultrafast kinodynamic planning offers exciting opportunities
+      for robotics
+    url: https://techxplore.com/news/2026-12-ultrafast-kinodynamic-opportunities-robotics.html
+    summary: Robot motions over time are governed by their dynamics, which are often
+      derived from the laws of physics. As a result, it is extremely important
+      to ensure that any motions planned for a robot are dynamically feasible to
+      enable safe and accurate operation. Yet planning such motions, known as
+      kinodynamic planning, is often slow and inefficient due to the complexity
+      of the dynamics constraints.
+    imageUrl: https://scx2.b-cdn.net/gfx/news/hires/2026/digital-robot-arm.jpg
     categories:
       - Robotics
-    publishedAt: 2026-12-21T10:00:13.000Z
+    publishedAt: 2026-12-22T12:40:04.000Z
     source: TechXplore — Robotics
-  - title: Study opens a route toward more sustainable ammonia production
-    url: https://news.mit.edu/2026/study-opens-route-toward-more-sustainable-ammonia-production-1221
-    summary: Producing ammonia is an energy- and carbon-intensive process that
-      consumes about 1.4 percent of the world’s energy and emits about 2 percent
-      of global greenhouse gas emission every year.
-    imageUrl: https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202612/MIT-AmmoniaReduct-01-press.jpg?itok=1zorMgfd
+  - title: This bacteria-powered computer gets more powerful as it grows
+    url: https://www.sciencedaily.com/releases/2026/12/261218221246.htm
+    summary: Scientists have created a living computer that uses rapidly multiplying
+      bacteria to explore countless mathematical possibilities simultaneously,
+      requiring far fewer resources than conventional computers. The
+      breakthrough could help tackle extraordinarily complex problems in
+      artificial intelligence, encryption, and molecular biology.
+    imageUrl: https://www.sciencedaily.com/images/1920/bacteria-powered-computer-processor.webp
     categories: []
-    publishedAt: 2026-12-21T10:00:00.000Z
-    source: MIT Engineering
-  - title: The Top 5 Computing Stories of 2026
-    url: https://spectrum.ieee.org/top-computing-news-stories-2026
-    summary: If 2025 was the year AI learned to code, 2026 was the year the industry
-      had to figure out how to deal with that reality. AI data centers shifted
-      from mostly training new models to serving existing ones to users, forcing
-      a redesign of the chips, memory, and data center hardware. Top-of-the-line
-      AI coding tools found holes in existing software, causing a crisis in
-      cybersecurity. Tech giants announced plans to send constellations of tiny
-      data centers into space, pushed off Earth by the growing energy shortage.
-      Nonetheless, massive data center constructions here on Earth have shown no
-      signs of slowing down.
-    imageUrl: https://spectrum.ieee.org/media-library/3d-rendering-of-a-server-rack-with-led-lighting-and-ethernet-cables.jpg?id=68943175&width=1245&height=700&coordinates=0%2C469%2C0%2C469
-    categories:
-      - Cybersecurity
-      - Computing
-      - Inferencing
-      - Data-centers
-    publishedAt: 2026-12-20T14:00:02.000Z
-    source: IEEE Spectrum — Computing & Chips
-  - title: Just three simple food swaps could make your meals healthier and up to
-      34% cheaper
-    url: https://www.sciencedaily.com/releases/2026/12/261217201321.htm
-    summary: Researchers have developed an AI system that can make everyday meals
-      healthier and more affordable by swapping just one to three ingredients.
-      Computational tests showed that these simple changes could improve
-      nutritional quality by 10% while reducing meal costs by up to 34%.
-    imageUrl: https://www.sciencedaily.com/images/1920/smartphone-tracking-nutrition-facts-and-calories-in-food.webp
-    categories: []
-    publishedAt: 2026-12-19T14:54:13.000Z
+    publishedAt: 2026-12-22T03:47:23.000Z
     source: ScienceDaily — Robotics
-  - title: A 72-year-old invention could unlock more powerful quantum computers
-    url: https://www.sciencedaily.com/releases/2026/12/261215010444.htm
-    summary: A nearly forgotten technology invented before the laser could help
-      overcome one of quantum computing’s biggest challenges. Scientists have
-      developed a diamond-based microwave amplifier that boosts faint signals
-      more than 1,000-fold while adding remarkably little noise. The device
-      overcomes several limitations of existing amplifiers, potentially making
-      quantum computers more accurate, reliable, and scalable.
-    imageUrl: https://www.sciencedaily.com/images/1920/quantum-computer-processor-with-superconducting-circuits.webp
-    categories: []
-    publishedAt: 2026-12-19T14:11:11.000Z
-    source: ScienceDaily — Computer Science
-  - title: "Video Friday: All Terrain Quadruped Rocks Arms"
+  - title: "Video Friday: All-Terrain Quadruped Rocks Arms"
     url: https://spectrum.ieee.org/video-friday-quadruped-robot-arms
     summary: Video Friday is your weekly selection of awesome robotics videos,
       collected by your friends at IEEE Spectrum robotics. We also post a weekly
@@ -119,17 +101,6 @@ articles:
       - Drones
     publishedAt: 2026-12-18T17:30:01.000Z
     source: IEEE Spectrum — Robotics
-  - title: AI could spot early signs of Alzheimer’s in under a minute
-    url: https://www.sciencedaily.com/releases/2026/12/261215225746.htm
-    summary: Scientists are developing an AI-powered screening tool that could
-      uncover hidden signs of dementia and Alzheimer’s disease simply by
-      analyzing how people speak. The technology could detect subtle cognitive
-      changes in under a minute, potentially years before conventional screening
-      methods.
-    imageUrl: https://www.sciencedaily.com/images/1920/brain-scan-glitch-disease.webp
-    categories: []
-    publishedAt: 2026-12-18T12:53:19.000Z
-    source: ScienceDaily — Artificial Intelligence
   - title: "From waste to walls: Growing buildings out of seaweed "
     url: https://news.mit.edu/2026/waste-walls-growing-buildings-out-seaweed-1217
     summary: As oceans warm, seaweed is piling up on coastlines worldwide. At the
