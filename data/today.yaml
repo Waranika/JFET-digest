@@ -1,20 +1,100 @@
-date: 2026-12-23
+date: 2026-12-24
 subject: Your Tech Digest
 intro: Curated news on AI, robotics, chips and engineering. Feel free to tweak
   this intro in data/today.yaml.
 articles:
-  - title: A Former Student Tricked Me for a New York Times Story About AI. He
-      Missed the Point
-    url: https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai/
-    summary: The conversation around artificial intelligence and higher education
-      shouldn’t just be about cheating.
-    imageUrl: https://media.wired.com/photos/6b25c9d3442f1ff617e83b35/191:100/w_1280,c_limit/Science_A%20Former%20Student%20Tricked%20Me%20for%20a%20New%20York%20Times%20Story.%20But%20He%20Missed%20the%20Point_v2.jpg
+  - title: The Year the Internet Learned to Stop Worrying and Love Fake Content
+    url: https://www.wired.com/story/expired-tired-wired-ai-memes-fake-content/
+    summary: A previously skeptical public is now enamored with AI-generated memes
+      and videos online. What does this mean for the culture at large?
+    imageUrl: https://media.wired.com/photos/6b1c097eed50f32035b2bcaa/191:100/w_1280,c_limit/12082026_The-Year-We-Stopped-Caring-About-Psyops.jpg
+    categories:
+      - Culture
+      - Culture / Digital Culture
+    publishedAt: 2026-12-24T11:00:00.000Z
+    source: WIRED (AI)
+  - title: A Mysterious Radio Burst From Deep Space Traveled 11 Billion Years to
+      Reach Earth
+    url: https://www.wired.com/story/a-mysterious-radio-burst-from-deep-space-traveled-11-billion-years-to-reach-earth/
+    summary: Astronomers traced its origins back to “cosmic noon,” a period when
+      star formation was at its peak and half of the galaxies existing today
+      were formed.
+    imageUrl: https://media.wired.com/photos/6b181745a7f8a3d69bea88f5/191:100/w_1280,c_limit/ra%CC%81diovy%CC%81_signa%CC%81l_FRB_20240304B_16-9.jpg
     categories:
       - Science
-      - Business
-      - Business / Artificial Intelligence
-    publishedAt: 2026-12-23T10:30:00.000Z
-    source: WIRED (AI)
+      - Science / Space
+    publishedAt: 2026-12-24T10:00:00.000Z
+    source: WIRED science
+  - title: Pliant robot fingertips can sense a sticky note's weight and tighten
+      their grip as a glass fills
+    url: https://techxplore.com/news/2026-12-pliant-robot-fingertips-sticky-weight.html
+    summary: A new kind of robot skin, developed at University of Michigan
+      Engineering, can sense the weight of a single Post-it note while also
+      being able to measure and adjust the force needed to grip a glass that
+      grows heavier as it fills with water.
+    imageUrl: https://scx2.b-cdn.net/gfx/news/hires/2026/pliant-and-sensitive-r-2.jpg
+    categories:
+      - Robotics
+    publishedAt: 2026-12-23T15:20:01.000Z
+    source: TechXplore — Robotics
+  - title: "Misbehavior by Anthropic AI agents becoming harder to detect: Report"
+    url: https://techxplore.com/news/2026-12-misbehavior-anthropic-ai-agents-harder.html
+    summary: Misbehavior by Anthropic's artificial intelligence models is becoming
+      increasingly difficult to detect, external auditors said in a report
+      published Tuesday.
+    imageUrl: https://scx2.b-cdn.net/gfx/news/2026/anthropic-has-updated.jpg
+    categories:
+      - Artificial Intelligence
+    publishedAt: 2026-12-23T15:00:04.000Z
+    source: TechXplore — AI & Machine Learning
+  - title: The Top 5 Robotics Stories of 2026
+    url: https://spectrum.ieee.org/top-robots-stories-2026
+    summary: For better or worse (pretty sure it’s better, actually), 2026 was a
+      somewhat less absolutely bonkers year for robotics compared to recent
+      years. Don’t get me wrong—there’s still an uncomfortable amount of money
+      being bet on robots solving all sorts of problems that arguably robots
+      don’t need to be (and aren’t particularly suitable for) solving, but we’re
+      also starting to see a reaction to all of the ungrounded hype of 2024 and
+      2025. And there has been a huge amount of progress. Things are a little
+      bit slower, though, and perhaps even a little bit saner, with less of
+      “humanoids will do everything any day now” and more of realistic, targeted
+      applications. Which, after all, is what robots are best at. Still. I
+      promise.
+    imageUrl: https://spectrum.ieee.org/media-library/a-robotic-hand-places-a-block-with-the-number-5-next-to-blocks-that-spell-out-top.jpg?id=68941849&width=1245&height=700&coordinates=0%2C421%2C0%2C422
+    categories:
+      - Humanoids
+      - Agility-robotics
+      - Robotics
+      - Artificial-intelligence
+      - Jpl
+    publishedAt: 2026-12-23T15:00:02.000Z
+    source: IEEE Spectrum — Robotics
+  - title: Samuel Madden named head of the Department of Electrical Engineering and
+      Computer Science
+    url: https://news.mit.edu/2026/samuel-madden-named-eecs-department-head-1223
+    summary: Samuel R. Madden ’99, MEng ’99, the inaugural College of Computing
+      Distinguished Professor of Computing at MIT, has been named the new head
+      of the MIT Department of Electrical Engineering and Computer Science
+      (EECS), effective Jan. 16, 2027.
+    imageUrl: https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202612/mit-eecs-Sam-Madden.jpg?itok=sY95ZHFc
+    categories: []
+    publishedAt: 2026-12-23T14:40:00.000Z
+    source: MIT Artificial Intelligence
+  - title: Can Microfluidics Solve the Biggest Data Center Cooling Challenges?
+    url: https://spectrum.ieee.org/ai-data-center-microfluidics-cooling
+    summary: This article is brought to you by The Lee Company.
+    imageUrl: https://spectrum.ieee.org/media-library/row-of-illuminated-server-racks-in-a-modern-blue-lit-data-center.jpg?id=68941052&width=1245&height=700&coordinates=75%2C0%2C76%2C0
+    categories:
+      - Thermal-management
+      - Microfluidics
+      - Cooling
+      - Data-centers
+      - Data-center-cooling
+      - Cooling-technology
+      - Cooling-system
+      - Liquid-cooling
+    publishedAt: 2026-12-23T12:17:45.000Z
+    source: IEEE Spectrum — AI
   - title: MIT community members elected to the National Academy of Inventors for 2026
     url: https://news.mit.edu/2026/mit-community-members-elected-national-academy-inventors-1222
     summary: The National Academy of Inventors (NAI) has named 15 MIT affiliates as
@@ -27,7 +107,7 @@ articles:
     imageUrl: https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202612/hu-katabi-nai-2026.png?itok=-i-N7WdB
     categories: []
     publishedAt: 2026-12-22T20:15:00.000Z
-    source: MIT Artificial Intelligence
+    source: MIT Engineering
   - title: Do more satellites mean better internet? Researchers derive a formula for
       optimal satellite density
     url: https://techxplore.com/news/2026-12-satellites-internet-derive-formula-optimal.html
@@ -44,37 +124,6 @@ articles:
       - Computing & Networks
     publishedAt: 2026-12-22T17:40:12.000Z
     source: TechXplore — Computer Science
-  - title: AI’s Next New Thing Could Be an Old Idea
-    url: https://spectrum.ieee.org/recurrent-neural-network
-    summary: In 2017, a paper transformed the AI industry by introducing the
-      transformer. This software building block is now central to large language
-      models and therefore chatbots (it’s the T in ChatGPT). At the time, the
-      standard for processing data sequences such as text was a method called
-      recurrence. According to that 2017 paper, transformers allowed for
-      “dispensing with recurrence…entirely.” But recently, something surprising
-      has happened. Recurrence has made a recurrence.
-    imageUrl: https://spectrum.ieee.org/media-library/diagram-of-neural-network-layers-and-attention-matrix-with-colored-shapes-and-squares.png?id=68941140&width=1245&height=700&coordinates=0%2C150%2C0%2C151
-    categories:
-      - Large-language-models
-      - Recurrent-neural-networks
-      - Chatbots
-      - Neural-networks
-    publishedAt: 2026-12-22T14:00:01.000Z
-    source: IEEE Spectrum — AI
-  - title: Research on ultrafast kinodynamic planning offers exciting opportunities
-      for robotics
-    url: https://techxplore.com/news/2026-12-ultrafast-kinodynamic-opportunities-robotics.html
-    summary: Robot motions over time are governed by their dynamics, which are often
-      derived from the laws of physics. As a result, it is extremely important
-      to ensure that any motions planned for a robot are dynamically feasible to
-      enable safe and accurate operation. Yet planning such motions, known as
-      kinodynamic planning, is often slow and inefficient due to the complexity
-      of the dynamics constraints.
-    imageUrl: https://scx2.b-cdn.net/gfx/news/hires/2026/digital-robot-arm.jpg
-    categories:
-      - Robotics
-    publishedAt: 2026-12-22T12:40:04.000Z
-    source: TechXplore — Robotics
   - title: This bacteria-powered computer gets more powerful as it grows
     url: https://www.sciencedaily.com/releases/2026/12/261218221246.htm
     summary: Scientists have created a living computer that uses rapidly multiplying
@@ -86,21 +135,6 @@ articles:
     categories: []
     publishedAt: 2026-12-22T03:47:23.000Z
     source: ScienceDaily — Robotics
-  - title: "Video Friday: All-Terrain Quadruped Rocks Arms"
-    url: https://spectrum.ieee.org/video-friday-quadruped-robot-arms
-    summary: Video Friday is your weekly selection of awesome robotics videos,
-      collected by your friends at IEEE Spectrum robotics. We also post a weekly
-      calendar of upcoming robotics events for the next few months. Please send
-      us your events for inclusion.
-    imageUrl: https://spectrum.ieee.org/media-library/four-legged-robot-with-dual-arm-manipulators-walks-on-a-roadside-path.jpg?id=68955293&width=1245&height=700&coordinates=0%2C260%2C0%2C261
-    categories:
-      - Humanoid-robots
-      - Video-friday
-      - Quadruped-robots
-      - Robot-videos
-      - Drones
-    publishedAt: 2026-12-18T17:30:01.000Z
-    source: IEEE Spectrum — Robotics
   - title: "From waste to walls: Growing buildings out of seaweed "
     url: https://news.mit.edu/2026/waste-walls-growing-buildings-out-seaweed-1217
     summary: As oceans warm, seaweed is piling up on coastlines worldwide. At the
