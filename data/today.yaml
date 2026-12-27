@@ -1,19 +1,60 @@
-date: 2026-12-25
+date: 2026-12-27
 subject: Your Tech Digest
 intro: Curated news on AI, robotics, chips and engineering. Feel free to tweak
   this intro in data/today.yaml.
 articles:
-  - title: This Is What a Quantum Guitar Sounds Like
-    url: https://www.wired.com/story/this-is-what-a-quantum-guitar-sounds-like/
-    summary: A metal musician and physics professor built a quantum guitar, the
-      sound of which is manipulated by a qubit in a synthesizer. Here’s how it
-      works.
-    imageUrl: https://media.wired.com/photos/6b2586d97bc8e5f18b271ec1/191:100/w_1280,c_limit/guitarra.jpg
+  - title: Vibe Printing Is the Future of Manufacturing
+    url: https://www.wired.com/story/expired-tired-wired-ai-home-manufacturing/
+    summary: Made in China? Not anymore. Using AI chatbots and 3D printers, a new
+      movement spent this year making toys, props, and housewares right at home.
+    imageUrl: https://media.wired.com/photos/6b230a3cc79e9882e33746d1/191:100/w_1280,c_limit/Home%20Factory%20final.jpg
+    categories:
+      - Business
+      - Business / Artificial Intelligence
+    publishedAt: 2026-12-27T11:00:00.000Z
+    source: WIRED (AI)
+  - title: Climate Change Is Coming for Your Cup of Coffee
+    url: https://www.wired.com/story/climate-change-is-coming-for-your-cup-of-coffee/
+    summary: With rising temperatures and increasing water stress, the quality of
+      coffee is already on the decline and is only expected to drop further.
+    imageUrl: https://media.wired.com/photos/6b11edb5d965307d5a4834d8/191:100/w_1280,c_limit/cambio%20clim%C3%A1tico%201754479601.jpg
     categories:
       - Science
-      - Science / Physics and Math
-    publishedAt: 2026-12-25T10:00:00.000Z
+      - Science / Environment
+    publishedAt: 2026-12-27T10:30:00.000Z
     source: WIRED science
+  - title: Power-Hungry Data Centers Welcome Analog Chips in 2027
+    url: https://spectrum.ieee.org/analog-ai-chips
+    summary: "In 2027, chipmaker Mythic AI will launch Vanguard, a data-processing
+      device designed for the hefty workloads of large language models. AI
+      accelerators and related hardware abound these days, but Vanguard’s
+      product isn’t like most others in one crucial regard: It does analog
+      computation."
+    imageUrl: https://spectrum.ieee.org/media-library/abstract-colored-waves-and-translucent-rectangles-on-a-dark-textured-background.png?id=68935925&width=1245&height=700&coordinates=0%2C390%2C0%2C391
+    categories:
+      - Gpus
+      - Data-centers
+      - Edge-ai
+      - Large-language-models
+      - Analog-ai
+    publishedAt: 2026-12-26T15:00:02.000Z
+    source: IEEE Spectrum — AI
+  - title: "Video Friday: Happy Robot Holidays 2026!"
+    url: https://spectrum.ieee.org/video-friday-christmas-robot-2026
+    summary: Video Friday is your weekly selection of awesome robotics videos,
+      collected by your friends at IEEE Spectrum robotics. We also post a weekly
+      calendar of upcoming robotics events for the next few months. Please send
+      us your events for inclusion.
+    imageUrl: https://spectrum.ieee.org/media-library/humanoid-and-dog-robots-watch-a-front-end-loader-drop-a-pile-of-wrapped-presents.gif?id=68995996&width=1245&height=700&coordinates=0%2C139%2C0%2C140
+    categories:
+      - Humanoid-robots
+      - Video-friday
+      - Surgical-robots
+      - Quadruped-robots
+      - Robotics-videos
+      - Holidays
+    publishedAt: 2026-12-25T17:00:02.000Z
+    source: IEEE Spectrum — Robotics
   - title: "MIT at COP31: Progress beyond the negotiating table"
     url: https://news.mit.edu/2026/mit-cop31-progress-beyond-negotiating-table-1224
     summary: Delegates from nearly 200 countries gathered in Antalya, Türkiye, for
@@ -26,26 +67,6 @@ articles:
     categories: []
     publishedAt: 2026-12-24T16:40:00.000Z
     source: MIT Artificial Intelligence
-  - title: Humanoid Robots Take a Step Back From Legs
-    url: https://spectrum.ieee.org/wheeled-humanoid-robot
-    summary: The promise of fully humanoid robots is that by replicating the human
-      form, they will rapidly be able to integrate into all sorts of jobs that
-      humans do now. So far, this promise remains unrealized. Despite splashy,
-      high-profile demonstrations, humanoid robots have yet to be deployed in
-      any large-scale commercial setting. Cost, complexity, and the fundamental
-      risk of a robot that has to constantly balance itself are all factors
-      working against legged humanoids. Anywhere a legged robot is working
-      around humans, it presents a potential danger of falling on them, which
-      has made prospective customers wary.
-    imageUrl: https://spectrum.ieee.org/media-library/a-large-silver-and-black-robot-with-a-humanoid-upper-torso-and-a-wheeled-base-drives-through-a-modern-industrial-workspace.jpg?id=68933859&width=1245&height=700&coordinates=0%2C128%2C0%2C128
-    categories:
-      - Legged-robots
-      - Wheeled-robots
-      - Bipedal-robots
-      - Industrial-robots
-      - Humanoid-robots
-    publishedAt: 2026-12-24T14:00:03.000Z
-    source: IEEE Spectrum — Robotics
   - title: Just 5 minutes with AI changed nearly 1 in 3 people’s minds
     url: https://www.sciencedaily.com/releases/2026/12/261223070758.htm
     summary: A five-minute conversation with an AI chatbot convinced nearly one in
@@ -56,16 +77,6 @@ articles:
     categories: []
     publishedAt: 2026-12-24T11:11:57.000Z
     source: ScienceDaily — Robotics
-  - title: The Year the Internet Learned to Stop Worrying and Love Fake Content
-    url: https://www.wired.com/story/expired-tired-wired-ai-memes-fake-content/
-    summary: A previously skeptical public is now enamored with AI-generated memes
-      and videos online. What does this mean for the culture at large?
-    imageUrl: https://media.wired.com/photos/6b1c097eed50f32035b2bcaa/191:100/w_1280,c_limit/12082026_The-Year-We-Stopped-Caring-About-Psyops.jpg
-    categories:
-      - Culture
-      - Culture / Digital Culture
-    publishedAt: 2026-12-24T11:00:00.000Z
-    source: WIRED (AI)
   - title: Pliant robot fingertips can sense a sticky note's weight and tighten
       their grip as a glass fills
     url: https://techxplore.com/news/2026-12-pliant-robot-fingertips-sticky-weight.html
@@ -81,7 +92,7 @@ articles:
   - title: Can Microfluidics Solve the Biggest Data Center Cooling Challenges?
     url: https://spectrum.ieee.org/ai-data-center-microfluidics-cooling
     summary: This article is brought to you by The Lee Company.
-    imageUrl: https://spectrum.ieee.org/media-library/row-of-illuminated-server-racks-in-a-modern-blue-lit-data-center.jpg?id=68941052&width=1200&height=800&coordinates=187%2C0%2C187%2C0
+    imageUrl: https://spectrum.ieee.org/media-library/row-of-illuminated-server-racks-in-a-modern-blue-lit-data-center.jpg?id=68941052&width=1245&height=700&coordinates=75%2C0%2C76%2C0
     categories:
       - Thermal-management
       - Microfluidics
@@ -92,7 +103,7 @@ articles:
       - Cooling-system
       - Liquid-cooling
     publishedAt: 2026-12-23T12:17:45.000Z
-    source: IEEE Spectrum — AI
+    source: IEEE Spectrum — Computing & Chips
   - title: MIT community members elected to the National Academy of Inventors for 2026
     url: https://news.mit.edu/2026/mit-community-members-elected-national-academy-inventors-1222
     summary: The National Academy of Inventors (NAI) has named 15 MIT affiliates as
