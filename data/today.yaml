@@ -1,33 +1,55 @@
-date: 2026-12-28
+date: 2026-12-29
 subject: Your Tech Digest
 intro: Curated news on AI, robotics, chips and engineering. Feel free to tweak
   this intro in data/today.yaml.
 articles:
-  - title: Math Drama Is Officially the Sexiest Drama
-    url: https://www.wired.com/story/expired-tired-wired-ai-has-made-math-spicy/
-    summary: "In 2026, AI came for the mathematicians, raising the question: Is
-      anyone safe?"
-    imageUrl: https://media.wired.com/photos/6b230a3af4cec4f5c1498e0e/191:100/w_1280,c_limit/Spicy%20math%20final.jpg
+  - title: Get Ready for AI in Your Brain
+    url: https://www.wired.com/story/expired-tired-wired-brain-computer-interfaces-ai/
+    summary: AI bros have been talking for years about merging human intelligence
+      and artificial intelligence. Now they want to do it through BCIs.
+    imageUrl: https://media.wired.com/photos/6b230a3af4f7a34065314ac7/191:100/w_1280,c_limit/Ai%20in%20your%20brain%20final.jpg
     categories:
-      - Business
-    publishedAt: 2026-12-28T11:00:00.000Z
+      - Science
+    publishedAt: 2026-12-29T11:00:00.000Z
     source: WIRED (AI)
-  - title: Power-Hungry Data Centers Welcome Analog Chips in 2027
-    url: https://spectrum.ieee.org/analog-ai-chips
-    summary: "In 2027, chipmaker Mythic AI will launch Vanguard, a data-processing
-      device designed for the hefty workloads of large language models. AI
-      accelerators and related hardware abound these days, but Vanguard’s
-      product isn’t like most others in one crucial regard: It does analog
-      computation."
-    imageUrl: https://spectrum.ieee.org/media-library/abstract-colored-waves-and-translucent-rectangles-on-a-dark-textured-background.png?id=68935925&width=1245&height=700&coordinates=0%2C390%2C0%2C391
+  - title: Open-source tool helps AI pipelines skip unnecessary processing
+    url: https://techxplore.com/news/2026-12-source-tool-ai-pipelines-unnecessary.html
+    summary: Data pipelines involve much more than running AI models. Before data
+      can be used, it often passes through a series of processing steps. Videos
+      may be broken down into individual frames, audio transcribed, images
+      analyzed, and machine learning models used to extract information from
+      different types of data.
+    imageUrl: https://scx2.b-cdn.net/gfx/news/2026/new-ai-tool-doing-noth.jpg
     categories:
-      - Gpus
-      - Data-centers
-      - Edge-ai
-      - Large-language-models
-      - Analog-ai
-    publishedAt: 2026-12-26T15:00:02.000Z
+      - Computing & Networks
+    publishedAt: 2026-12-28T17:20:01.000Z
+    source: TechXplore — Computer Science
+  - title: Brain-Like Computing Is Coming to Consumers in 2027
+    url: https://spectrum.ieee.org/neuromorphic-gadgets
+    summary: Neuromorphic computers—which draw inspiration from the brain’s wiring
+      and its knack for doing a lot with just a little energy—have so far
+      remained largely in the domain of research and niche applications. But the
+      coming year could mark a shift, in which neuromorphic chips reach
+      consumers in a new market.
+    imageUrl: https://spectrum.ieee.org/media-library/stylized-pink-microchip-with-organic-neuron-like-pattern-on-dark-blue-background.png?id=68941512&width=2000&height=1500&coordinates=0%2C0%2C0%2C0
+    categories:
+      - Neuromorphic-chips
+      - Sensors
+      - Low-power
+      - Spiking-neural-networks
+    publishedAt: 2026-12-28T15:00:03.000Z
     source: IEEE Spectrum — AI
+  - title: Scientists discover a strange form of magnetism that exists in just one
+      dimension
+    url: https://www.sciencedaily.com/releases/2026/12/261223070414.htm
+    summary: Scientists have uncovered a strange form of quantum magnetism in sodium
+      superoxide that effectively operates in just one dimension. When cooled to
+      extremely low temperatures, the material appears to enter an unusual
+      nonmagnetic state as neighboring electron spins pair up.
+    imageUrl: https://www.sciencedaily.com/images/1920/abstract-atomic-material-quantum-magnetism.webp
+    categories: []
+    publishedAt: 2026-12-28T01:38:02.000Z
+    source: ScienceDaily — Engineering
   - title: "Video Friday: Happy Robot Holidays 2026!"
     url: https://spectrum.ieee.org/video-friday-christmas-robot-2026
     summary: Video Friday is your weekly selection of awesome robotics videos,
@@ -78,21 +100,6 @@ articles:
       - Robotics
     publishedAt: 2026-12-23T15:20:01.000Z
     source: TechXplore — Robotics
-  - title: Can Microfluidics Solve the Biggest Data Center Cooling Challenges?
-    url: https://spectrum.ieee.org/ai-data-center-microfluidics-cooling
-    summary: This article is brought to you by The Lee Company.
-    imageUrl: https://spectrum.ieee.org/media-library/row-of-illuminated-server-racks-in-a-modern-blue-lit-data-center.jpg?id=68941052&width=1245&height=700&coordinates=75%2C0%2C76%2C0
-    categories:
-      - Thermal-management
-      - Microfluidics
-      - Cooling
-      - Data-centers
-      - Data-center-cooling
-      - Cooling-technology
-      - Cooling-system
-      - Liquid-cooling
-    publishedAt: 2026-12-23T12:17:45.000Z
-    source: IEEE Spectrum — Computing & Chips
   - title: MIT community members elected to the National Academy of Inventors for 2026
     url: https://news.mit.edu/2026/mit-community-members-elected-national-academy-inventors-1222
     summary: The National Academy of Inventors (NAI) has named 15 MIT affiliates as
@@ -106,17 +113,6 @@ articles:
     categories: []
     publishedAt: 2026-12-22T20:15:00.000Z
     source: MIT Engineering
-  - title: This bacteria-powered computer gets more powerful as it grows
-    url: https://www.sciencedaily.com/releases/2026/12/261218221246.htm
-    summary: Scientists have created a living computer that uses rapidly multiplying
-      bacteria to explore countless mathematical possibilities simultaneously,
-      requiring far fewer resources than conventional computers. The
-      breakthrough could help tackle extraordinarily complex problems in
-      artificial intelligence, encryption, and molecular biology.
-    imageUrl: https://www.sciencedaily.com/images/1920/bacteria-powered-computer-processor.webp
-    categories: []
-    publishedAt: 2026-12-22T03:47:23.000Z
-    source: ScienceDaily — Computer Science
   - title: "From waste to walls: Growing buildings out of seaweed "
     url: https://news.mit.edu/2026/waste-walls-growing-buildings-out-seaweed-1217
     summary: As oceans warm, seaweed is piling up on coastlines worldwide. At the
@@ -127,18 +123,6 @@ articles:
     categories: []
     publishedAt: 2026-12-17T05:00:00.000Z
     source: MIT Robotics
-  - title: Diamonds aren’t forever at eight times the speed of sound
-    url: https://www.sciencedaily.com/releases/2026/12/261213035434.htm
-    summary: Scientists blasted a diamond composite with aluminum projectiles
-      traveling roughly 6,500 miles per hour and discovered an astonishing
-      transformation. Within microseconds, portions of the diamond converted
-      into graphite, which helped absorb and dissipate the energy of the impact.
-      This unexpected behavior could inspire a new generation of protective
-      materials capable of withstanding extreme conditions.
-    imageUrl: https://www.sciencedaily.com/images/1920/hypersonic-impact-experiment.webp
-    categories: []
-    publishedAt: 2026-12-14T04:16:38.000Z
-    source: ScienceDaily — Engineering
   - title: Our 10 Favorite DIY Hands On Projects, 2026 Edition
     url: https://spectrum.ieee.org/hands-on-diy-2678501503
     summary: "It’s time to give you all another peek behind the curtain here at IEEE
