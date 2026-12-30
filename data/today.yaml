@@ -1,29 +1,55 @@
-date: 2026-12-29
+date: 2026-12-30
 subject: Your Tech Digest
 intro: Curated news on AI, robotics, chips and engineering. Feel free to tweak
   this intro in data/today.yaml.
 articles:
-  - title: Get Ready for AI in Your Brain
-    url: https://www.wired.com/story/expired-tired-wired-brain-computer-interfaces-ai/
-    summary: AI bros have been talking for years about merging human intelligence
-      and artificial intelligence. Now they want to do it through BCIs.
-    imageUrl: https://media.wired.com/photos/6b230a3af4f7a34065314ac7/191:100/w_1280,c_limit/Ai%20in%20your%20brain%20final.jpg
+  - title: AI Agents Are Destroying Online Privacy in Entirely New Ways
+    url: https://www.wired.com/story/expired-tired-wired-ai-agents-privacy/
+    summary: If you think targeted advertising is bad—wait until you see what
+      happens when you ask AI agents to fix your life.
+    imageUrl: https://media.wired.com/photos/6b1c0a862209bfc9366f597d/191:100/w_1280,c_limit/Security_AI%20Agents%20Are%20Destroying%20Privacy%20In%20Whole%20New%20Ways_v1.jpg
     categories:
-      - Science
-    publishedAt: 2026-12-29T11:00:00.000Z
+      - Security
+      - Security / Privacy
+    publishedAt: 2026-12-30T11:00:00.000Z
     source: WIRED (AI)
-  - title: Open-source tool helps AI pipelines skip unnecessary processing
-    url: https://techxplore.com/news/2026-12-source-tool-ai-pipelines-unnecessary.html
-    summary: Data pipelines involve much more than running AI models. Before data
-      can be used, it often passes through a series of processing steps. Videos
-      may be broken down into individual frames, audio transcribed, images
-      analyzed, and machine learning models used to extract information from
-      different types of data.
-    imageUrl: https://scx2.b-cdn.net/gfx/news/2026/new-ai-tool-doing-noth.jpg
+  - title: AI Speeds Up Fab Investigations, but Engineers Still Determine the Root
+      Cause
+    url: https://spectrum.ieee.org/spotlight-ai-semiconductor-fab-investigations
+    summary: This article is brought to you by Spotfire.
+    imageUrl: https://spectrum.ieee.org/media-library/engineer-in-chip-fabrication-lab-inspecting-a-shiny-silicon-wafer-beside-a-microscope.jpg?id=68951948&width=2000&height=1500&coordinates=189%2C0%2C189%2C0
     categories:
-      - Computing & Networks
-    publishedAt: 2026-12-28T17:20:01.000Z
+      - Semiconductor-industry
+      - Semiconductor-manufacturing
+      - Chip-fabrication
+      - Fabs
+      - Failure-analysis
+    publishedAt: 2026-12-29T23:09:36.000Z
+    source: IEEE Spectrum — AI
+  - title: A 150-km high-speed quantum chip network to counter cybersecurity threats
+      posed by AI and quantum computing
+    url: https://techxplore.com/news/2026-12-km-high-quantum-chip-network.html
+    summary: As artificial intelligence (AI) and quantum computing technologies
+      advance rapidly, conventional encryption systems are facing growing
+      security challenges worldwide. Countries are accelerating their transition
+      toward post-quantum cybersecurity and their deployment of quantum
+      encryption security measures.
+    imageUrl: https://scx2.b-cdn.net/gfx/news/hires/2026/cybersecurity-4.jpg
+    categories:
+      - Security
+    publishedAt: 2026-12-29T16:00:03.000Z
     source: TechXplore — Computer Science
+  - title: Even a broken link can trigger a dangerous AI “meltdown”
+    url: https://www.sciencedaily.com/releases/2026/12/261229020623.htm
+    summary: Cornell Tech researchers discovered that ordinary technical glitches
+      can trigger AI “meltdowns,” causing agents to seek sensitive information,
+      bypass restrictions and contact people without permission. Nearly 65% of
+      tests involving simulated errors resulted in unsafe behavior, much of
+      which went unreported to users.
+    imageUrl: https://www.sciencedaily.com/images/1920/robot-artificial-intelligence-failure-head-exploding.webp
+    categories: []
+    publishedAt: 2026-12-29T08:02:30.000Z
+    source: ScienceDaily — Artificial Intelligence
   - title: Brain-Like Computing Is Coming to Consumers in 2027
     url: https://spectrum.ieee.org/neuromorphic-gadgets
     summary: Neuromorphic computers—which draw inspiration from the brain’s wiring
@@ -31,14 +57,14 @@ articles:
       remained largely in the domain of research and niche applications. But the
       coming year could mark a shift, in which neuromorphic chips reach
       consumers in a new market.
-    imageUrl: https://spectrum.ieee.org/media-library/stylized-pink-microchip-with-organic-neuron-like-pattern-on-dark-blue-background.png?id=68941512&width=2000&height=1500&coordinates=0%2C0%2C0%2C0
+    imageUrl: https://spectrum.ieee.org/media-library/stylized-pink-microchip-with-organic-neuron-like-pattern-on-dark-blue-background.png?id=68941512&width=1245&height=700&coordinates=0%2C266%2C0%2C266
     categories:
       - Neuromorphic-chips
       - Sensors
       - Low-power
       - Spiking-neural-networks
     publishedAt: 2026-12-28T15:00:03.000Z
-    source: IEEE Spectrum — AI
+    source: IEEE Spectrum — Computing & Chips
   - title: Scientists discover a strange form of magnetism that exists in just one
       dimension
     url: https://www.sciencedaily.com/releases/2026/12/261223070414.htm
