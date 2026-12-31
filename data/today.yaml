@@ -1,44 +1,77 @@
-date: 2026-12-30
+date: 2026-12-31
 subject: Your Tech Digest
 intro: Curated news on AI, robotics, chips and engineering. Feel free to tweak
   this intro in data/today.yaml.
 articles:
-  - title: AI Agents Are Destroying Online Privacy in Entirely New Ways
-    url: https://www.wired.com/story/expired-tired-wired-ai-agents-privacy/
-    summary: If you think targeted advertising is bad—wait until you see what
-      happens when you ask AI agents to fix your life.
-    imageUrl: https://media.wired.com/photos/6b1c0a862209bfc9366f597d/191:100/w_1280,c_limit/Security_AI%20Agents%20Are%20Destroying%20Privacy%20In%20Whole%20New%20Ways_v1.jpg
+  - title: Australian supermarket chain expects to resume online services in January
+      after cyberattacks
+    url: https://techxplore.com/news/2026-12-australian-supermarket-chain-resume-online.html
+    summary: Australia's largest supermarket chain, Woolworths Group, announced
+      Thursday it expected to resume online shopping and delivery services in
+      January following cyberattacks that had reduced sales by 1 billion
+      Australian dollars ($647 million) since early December.
+    imageUrl: https://scx2.b-cdn.net/gfx/news/hires/2026/australia-supermarket-2.jpg
     categories:
       - Security
-      - Security / Privacy
-    publishedAt: 2026-12-30T11:00:00.000Z
-    source: WIRED (AI)
-  - title: AI Speeds Up Fab Investigations, but Engineers Still Determine the Root
-      Cause
-    url: https://spectrum.ieee.org/spotlight-ai-semiconductor-fab-investigations
-    summary: This article is brought to you by Spotfire.
-    imageUrl: https://spectrum.ieee.org/media-library/engineer-in-chip-fabrication-lab-inspecting-a-shiny-silicon-wafer-beside-a-microscope.jpg?id=68951948&width=2000&height=1500&coordinates=189%2C0%2C189%2C0
-    categories:
-      - Semiconductor-industry
-      - Semiconductor-manufacturing
-      - Chip-fabrication
-      - Fabs
-      - Failure-analysis
-    publishedAt: 2026-12-29T23:09:36.000Z
-    source: IEEE Spectrum — AI
-  - title: A 150-km high-speed quantum chip network to counter cybersecurity threats
-      posed by AI and quantum computing
-    url: https://techxplore.com/news/2026-12-km-high-quantum-chip-network.html
-    summary: As artificial intelligence (AI) and quantum computing technologies
-      advance rapidly, conventional encryption systems are facing growing
-      security challenges worldwide. Countries are accelerating their transition
-      toward post-quantum cybersecurity and their deployment of quantum
-      encryption security measures.
-    imageUrl: https://scx2.b-cdn.net/gfx/news/hires/2026/cybersecurity-4.jpg
-    categories:
-      - Security
-    publishedAt: 2026-12-29T16:00:03.000Z
+    publishedAt: 2026-12-31T11:11:08.000Z
     source: TechXplore — Computer Science
+  - title: "WIRED’s 2026 News Quiz: From Robotic Ducks to Viral Raccoons"
+    url: https://www.wired.com/story/expired-tired-wired-2026-news-quiz/
+    summary: How closely did you follow along during what was an absolutely chaotic
+      year in tech? Answer these 12 questions to find out.
+    imageUrl: https://media.wired.com/photos/6b258d3e940b33d1b4b60a7e/191:100/w_1280,c_limit/2026-News-Quiz-Business%202%20(0-00-07-13).jpg
+    categories:
+      - Gear
+    publishedAt: 2026-12-31T11:00:00.000Z
+    source: WIRED (AI)
+  - title: I’m a Nurse. This Is What I Wish Patients Knew About AI Medical Scribes
+    url: https://www.wired.com/story/nurse-advice-about-ai-medical-scribes/
+    summary: AI will likely be in the room to record and transcribe your next
+      doctor’s appointment. Here’s what to know about the benefits, risks, and
+      what your rights are as a patient.
+    imageUrl: https://media.wired.com/photos/6b1abfd1a3350a7aaacbc3d7/191:100/w_1280,c_limit/GettyImages-1405875628.jpg
+    categories:
+      - Science
+      - Science / Health
+    publishedAt: 2026-12-31T10:30:00.000Z
+    source: WIRED science
+  - title: Tiny magnetic whirlwinds reveal hidden flaws in quantum devices
+    url: https://www.sciencedaily.com/releases/2026/12/261229020619.htm
+    summary: Physicists have discovered that tiny magnetic whirlwinds can expose
+      hidden imperfections inside quantum devices without taking them apart. The
+      unexpected discovery could lead to better computer memory and more
+      powerful sensors at a fraction of the cost of traditional inspection
+      methods.
+    imageUrl: https://www.sciencedaily.com/images/1920/mapping-the-energy-landscape.webp
+    categories: []
+    publishedAt: 2026-12-30T15:20:12.000Z
+    source: ScienceDaily — Computer Science
+  - title: Top Tech 2027
+    url: https://spectrum.ieee.org/special-reports/top-tech-2027/
+    summary: 2026 will go down as one of the weirder years in tech. On the doorstep
+      of 2027, nobody is quite sure what to expect. But let’s make a few
+      predictions nonetheless.
+    imageUrl: https://spectrum.ieee.org/media-library/colorful-tech-poster-reading-top-tech-2027-innovation-in-interesting-times.png?id=69049141&width=1245&height=700&coordinates=0%2C378%2C0%2C378
+    categories:
+      - Type-cover
+      - Innovation
+      - Invention
+      - Technology-challenges
+    publishedAt: 2026-12-30T13:51:35.000Z
+    source: IEEE Spectrum — AI
+  - title: Artificial neural networks reveal how diverse experience shapes face
+      recognition
+    url: https://techxplore.com/news/2026-12-artificial-neural-networks-reveal-diverse.html
+    summary: A study published in PNAS Nexus uses artificial neural networks to
+      model the difficulty humans have recognizing faces of people from less
+      familiar racial groups. The tendency to recognize faces from familiar
+      racial groups more accurately than faces from less familiar racial groups
+      is known as the other-race effect (ORE).
+    imageUrl: https://scx2.b-cdn.net/gfx/news/2026/artificial-neural-netw.jpg
+    categories:
+      - Artificial Intelligence
+    publishedAt: 2026-12-30T12:20:04.000Z
+    source: TechXplore — AI & Machine Learning
   - title: Even a broken link can trigger a dangerous AI “meltdown”
     url: https://www.sciencedaily.com/releases/2026/12/261229020623.htm
     summary: Cornell Tech researchers discovered that ordinary technical glitches
@@ -50,21 +83,6 @@ articles:
     categories: []
     publishedAt: 2026-12-29T08:02:30.000Z
     source: ScienceDaily — Artificial Intelligence
-  - title: Brain-Like Computing Is Coming to Consumers in 2027
-    url: https://spectrum.ieee.org/neuromorphic-gadgets
-    summary: Neuromorphic computers—which draw inspiration from the brain’s wiring
-      and its knack for doing a lot with just a little energy—have so far
-      remained largely in the domain of research and niche applications. But the
-      coming year could mark a shift, in which neuromorphic chips reach
-      consumers in a new market.
-    imageUrl: https://spectrum.ieee.org/media-library/stylized-pink-microchip-with-organic-neuron-like-pattern-on-dark-blue-background.png?id=68941512&width=1245&height=700&coordinates=0%2C266%2C0%2C266
-    categories:
-      - Neuromorphic-chips
-      - Sensors
-      - Low-power
-      - Spiking-neural-networks
-    publishedAt: 2026-12-28T15:00:03.000Z
-    source: IEEE Spectrum — Computing & Chips
   - title: Scientists discover a strange form of magnetism that exists in just one
       dimension
     url: https://www.sciencedaily.com/releases/2026/12/261223070414.htm
@@ -82,7 +100,7 @@ articles:
       collected by your friends at IEEE Spectrum robotics. We also post a weekly
       calendar of upcoming robotics events for the next few months. Please send
       us your events for inclusion.
-    imageUrl: https://spectrum.ieee.org/media-library/humanoid-and-dog-robots-watch-a-front-end-loader-drop-a-pile-of-wrapped-presents.gif?id=68995996&width=1245&height=700&coordinates=0%2C139%2C0%2C140
+    imageUrl: https://spectrum.ieee.org/media-library/humanoid-and-dog-robots-watch-a-front-end-loader-drop-a-pile-of-wrapped-presents.gif?id=68995996&width=1200&height=800&coordinates=0%2C77%2C0%2C77
     categories:
       - Humanoid-robots
       - Video-friday
