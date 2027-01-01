@@ -1,8 +1,50 @@
-date: 2026-12-31
+date: 2027-01-01
 subject: Your Tech Digest
 intro: Curated news on AI, robotics, chips and engineering. Feel free to tweak
   this intro in data/today.yaml.
 articles:
+  - title: Musk downplays use of Anthropic's AI to train Grok
+    url: https://techxplore.com/news/2026-12-musk-downplays-anthropic-ai-grok.html
+    summary: Elon Musk on Wednesday downplayed SpaceX's unauthorized use of
+      artificial intelligence from rival developer Anthropic, which makes
+      Claude, to train its own AI assistant Grok, after a New York Times report
+      described the effort.
+    imageUrl: https://scx2.b-cdn.net/gfx/news/hires/2025/grok-1.jpg
+    categories:
+      - Artificial Intelligence
+    publishedAt: 2026-12-31T17:00:04.000Z
+    source: TechXplore — AI & Machine Learning
+  - title: AI-powered approach could unlock more powerful magnets for fusion energy
+    url: https://news.mit.edu/2026/ai-powered-approach-could-unlock-more-powerful-magnets-fusion-energy-1231
+    summary: For decades, building fusion power plants required building
+      stadium-sized structures. But the creation of better superconducting
+      magnets, which confine the reactor’s plasma fuel, dramatically shrink the
+      cost and size of fusion reactor designs. Although no one has built a
+      complete fusion power plant yet, tests have shown the superconducting
+      magnets meet the strength requirements for smaller reactors, raising hopes
+      of delivering clean, abundant energy from fusion power plants in the
+      2030s.
+    imageUrl: https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202612/MIT-Fusion-Magnets-01.jpg?itok=2fNklFlC
+    categories: []
+    publishedAt: 2026-12-31T16:00:00.000Z
+    source: MIT Artificial Intelligence
+  - title: Here’s to a Year of Innovating Interestingly
+    url: https://spectrum.ieee.org/weird-times-in-tech
+    summary: I’ve been seeing a lot of live comedy lately. By “a lot,” I mean three
+      shows in the last two months, which is more than the sum total in my life
+      up to now. Why comedy? Because these are weird, often troubling times, and
+      I’m choosing to laugh instead of cry, or collapse, or binge-watch
+      whatever.
+    imageUrl: https://spectrum.ieee.org/media-library/photo-illustration-of-a-glass-of-water-overlaid-with-a-graph-showing-levels-of-optimism-from-2025-to-2027.png?id=68993448&width=1245&height=700&coordinates=0%2C228%2C0%2C229
+    categories:
+      - Silicon-valley
+      - Ieee-spectrum
+      - Technology-forecast
+      - Tech-journalism
+      - Engineering-innovation
+      - Future-of-work
+    publishedAt: 2026-12-31T14:00:03.000Z
+    source: IEEE Spectrum — AI
   - title: Australian supermarket chain expects to resume online services in January
       after cyberattacks
     url: https://techxplore.com/news/2026-12-australian-supermarket-chain-resume-online.html
@@ -35,43 +77,19 @@ articles:
       - Science / Health
     publishedAt: 2026-12-31T10:30:00.000Z
     source: WIRED science
-  - title: Tiny magnetic whirlwinds reveal hidden flaws in quantum devices
-    url: https://www.sciencedaily.com/releases/2026/12/261229020619.htm
-    summary: Physicists have discovered that tiny magnetic whirlwinds can expose
-      hidden imperfections inside quantum devices without taking them apart. The
-      unexpected discovery could lead to better computer memory and more
-      powerful sensors at a fraction of the cost of traditional inspection
-      methods.
-    imageUrl: https://www.sciencedaily.com/images/1920/mapping-the-energy-landscape.webp
-    categories: []
-    publishedAt: 2026-12-30T15:20:12.000Z
-    source: ScienceDaily — Computer Science
   - title: Top Tech 2027
     url: https://spectrum.ieee.org/special-reports/top-tech-2027/
     summary: 2026 will go down as one of the weirder years in tech. On the doorstep
       of 2027, nobody is quite sure what to expect. But let’s make a few
       predictions nonetheless.
-    imageUrl: https://spectrum.ieee.org/media-library/colorful-tech-poster-reading-top-tech-2027-innovation-in-interesting-times.png?id=69049141&width=1245&height=700&coordinates=0%2C378%2C0%2C378
+    imageUrl: https://spectrum.ieee.org/media-library/colorful-tech-poster-reading-top-tech-2027-innovation-in-interesting-times.png?id=69049141&width=1200&height=800&coordinates=0%2C255%2C0%2C255
     categories:
       - Type-cover
       - Innovation
       - Invention
       - Technology-challenges
     publishedAt: 2026-12-30T13:51:35.000Z
-    source: IEEE Spectrum — AI
-  - title: Artificial neural networks reveal how diverse experience shapes face
-      recognition
-    url: https://techxplore.com/news/2026-12-artificial-neural-networks-reveal-diverse.html
-    summary: A study published in PNAS Nexus uses artificial neural networks to
-      model the difficulty humans have recognizing faces of people from less
-      familiar racial groups. The tendency to recognize faces from familiar
-      racial groups more accurately than faces from less familiar racial groups
-      is known as the other-race effect (ORE).
-    imageUrl: https://scx2.b-cdn.net/gfx/news/2026/artificial-neural-netw.jpg
-    categories:
-      - Artificial Intelligence
-    publishedAt: 2026-12-30T12:20:04.000Z
-    source: TechXplore — AI & Machine Learning
+    source: IEEE Spectrum — Computing & Chips
   - title: Even a broken link can trigger a dangerous AI “meltdown”
     url: https://www.sciencedaily.com/releases/2026/12/261229020623.htm
     summary: Cornell Tech researchers discovered that ordinary technical glitches
@@ -83,6 +101,17 @@ articles:
     categories: []
     publishedAt: 2026-12-29T08:02:30.000Z
     source: ScienceDaily — Artificial Intelligence
+  - title: Tiny magnetic whirlwinds reveal hidden flaws in quantum devices
+    url: https://www.sciencedaily.com/releases/2026/12/261229020619.htm
+    summary: Physicists have discovered that tiny magnetic whirlwinds can expose
+      hidden imperfections inside quantum devices without taking them apart. The
+      unexpected discovery could lead to better computer memory and more
+      powerful sensors at a fraction of the cost of traditional inspection
+      methods.
+    imageUrl: https://www.sciencedaily.com/images/1920/mapping-the-energy-landscape.webp
+    categories: []
+    publishedAt: 2026-12-29T07:06:19.000Z
+    source: ScienceDaily — Computer Science
   - title: Scientists discover a strange form of magnetism that exists in just one
       dimension
     url: https://www.sciencedaily.com/releases/2026/12/261223070414.htm
@@ -100,7 +129,7 @@ articles:
       collected by your friends at IEEE Spectrum robotics. We also post a weekly
       calendar of upcoming robotics events for the next few months. Please send
       us your events for inclusion.
-    imageUrl: https://spectrum.ieee.org/media-library/humanoid-and-dog-robots-watch-a-front-end-loader-drop-a-pile-of-wrapped-presents.gif?id=68995996&width=1200&height=800&coordinates=0%2C77%2C0%2C77
+    imageUrl: https://spectrum.ieee.org/media-library/humanoid-and-dog-robots-watch-a-front-end-loader-drop-a-pile-of-wrapped-presents.gif?id=68995996&width=1245&height=700&coordinates=0%2C139%2C0%2C140
     categories:
       - Humanoid-robots
       - Video-friday
@@ -110,18 +139,6 @@ articles:
       - Holidays
     publishedAt: 2026-12-25T17:00:02.000Z
     source: IEEE Spectrum — Robotics
-  - title: "MIT at COP31: Progress beyond the negotiating table"
-    url: https://news.mit.edu/2026/mit-cop31-progress-beyond-negotiating-table-1224
-    summary: Delegates from nearly 200 countries gathered in Antalya, Türkiye, for
-      COP31, the United Nations Climate Change Conference, and this year’s
-      attendance record hit an all-time high. More than 92,000 people registered
-      to attend in person, with another 3,335 signed up for virtual
-      participation, surpassing the record set by COP28 in Dubai, previously the
-      largest climate conference in U.N. history.
-    imageUrl: https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202612/mit-sloan-cop31.jpg?itok=NCuRCwBo
-    categories: []
-    publishedAt: 2026-12-24T16:40:00.000Z
-    source: MIT Artificial Intelligence
   - title: Just 5 minutes with AI changed nearly 1 in 3 people’s minds
     url: https://www.sciencedaily.com/releases/2026/12/261223070758.htm
     summary: A five-minute conversation with an AI chatbot convinced nearly one in
